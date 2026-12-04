@@ -1,0 +1,17 @@
+# Little things collected from around the web: quiz results, stamps, blinkies,
+# buttons from friends. Shown on collection.html; the newest also appears on Home.
+#
+# To add one, paste the code the site gives you between the triple quotes.
+# Or, for a picture you've saved yourself, put it in static/img/collection/ and
+# use image = "img/collection/name.gif" (plus link = "..." if it should link
+# somewhere) instead of code.
+
+# Sections of the page, in this order. Each item's "kind" must be one of these.
+kinds = ["Quiz results", "Stamps", "Blinkies", "Buttons"]
+
+[[item]]
+kind = "Quiz results"
+caption = "What Pokémon are you? Togetic."
+from = "The Cave of Dragonflies"          # optional: where you found it
+added = 2026-12-03
+code = '''<a href="http://www.dragonflycave.com/quizzes/what-pokemon-are-you/"><img src="http://www.dragonflycave.com/wpay/togetic.gif" alt="I am a Togetic!" title="Find out what Pokémon you are at The Cave of Dragonflies"></a>'''

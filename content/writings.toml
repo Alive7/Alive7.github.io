@@ -1,0 +1,8 @@
+# Everything listed on the Writings page.
+#
+# To add something: put the PDF (and, if you like, its .tex source) in
+# static/writings/, then add a [[writing]] block below. The page count, file
+# size and the little picture of the first page are worked out automatically.
+
+# Sections of the page, in this order. Each writing's "kind" must be one of these.
+kinds = ["Lecture notes", "Short notes", "Problem sets"]

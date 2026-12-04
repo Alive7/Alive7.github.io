@@ -1,0 +1,30 @@
+# Settings for the arXiv daily page. Edit this file, commit, and the next
+# nightly run will use the new settings. No code changes needed.
+
+# arXiv listings to read. Full list: https://arxiv.org/category_taxonomy
+categories = ["nucl-th"]
+
+# Also read papers cross-listed into these categories from elsewhere.
+include_cross_lists = true
+
+# A paper needs at least this interest score to be picked
+# (people you follow are always picked).
+min_score = 5
+
+# At most this many interest matches per day, best first.
+max_matches = 12
+
+# How many picks to show on the homepage.
+homepage_picks = 3
+
+# Papers by these people are always picked. "First Last" or "F. Last" both
+# work; matching is by surname plus first initial, ignoring accents.
+big_names = [
+  "Silas Beane",
+]
+
+# Phrase = weight. A phrase found in the title counts double. Matching
+# ignores case and only matches whole words: "island" finds "islands" but
+# not "islander". Negative weights push papers down.
+[keywords]
+

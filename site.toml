@@ -1,0 +1,19 @@
+# Site-wide settings used by scripts/build.py.
+
+name = "Owen Young"
+
+# The address the site is published at. Used for links in the RSS feed and
+# in the "link to this site" button code. No slash at the end.
+url = "https://alive7.github.io/"
+
+# Small print at the bottom of every page. Leave empty for none.
+footer_note = ""
+
+# One sentence about you, used when a page is shared as a link (and by search engines).
+description = "Owen Young's homepage: quantum mechanics, nuclear theory, and miscellaneous dabbelings and writtings."
+
+# Visitor counter. Sign up (free) at https://www.goatcounter.com, turn on
+# "Allow adding visitor counts on your website" in its settings, and put your
+# site code here: for https://yourname.goatcounter.com that's "yourname".
+# Leave it empty and the Geiger counter shows "Detector off".
+goatcounter = ""

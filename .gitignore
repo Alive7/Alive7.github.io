@@ -1,0 +1,10 @@
+# Built site (GitHub builds its own copy)
+_site/
+
+# Kept on your computer only: never pushed, never public
+private/
+
+# Clutter
+__pycache__/
+.DS_Store
+Thumbs.db

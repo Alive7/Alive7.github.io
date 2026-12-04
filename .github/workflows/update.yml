@@ -1,0 +1,68 @@
+name: Build and publish the site
+
+on:
+  # Every night: arXiv's new listings appear in its feed around midnight US
+  # Eastern, Monday to Friday, and the hadron of the day changes daily.
+  # 06:17 UTC is about 1am Eastern / 10pm Pacific.
+  schedule:
+    - cron: "17 6 * * *"
+  # A "Run workflow" button on the Actions tab, for testing.
+  workflow_dispatch:
+  # Rebuild whenever you push a change (a new post, a new PDF, an edit).
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install build tools
+        run: pip install -r requirements.txt
+
+      - name: Pick today's arXiv papers
+        if: github.event_name != 'push'
+        run: python scripts/update.py
+
+      - name: Save the new day to the repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new arXiv day to save."
+          else
+            git commit -m "arXiv daily: $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Build the site
+        run: python scripts/build.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,4 @@
+# The projects that updates can belong to.
+#
+# To post an update, add a Markdown file to content/posts/ (see the README).
+# status is one of: Active, Resting, Finished.

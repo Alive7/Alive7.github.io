@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{site_name}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{page_url}}">
+<meta property="og:image" content="{{site_url}}/img/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{root}}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="{{root}}favicon.png">
+<link rel="stylesheet" href="{{root}}style.css">
+<link rel="alternate" type="application/rss+xml" title="{{site_name}}: project updates" href="{{root}}rss.xml">
+{{head}}
+</head>
+<body>
+<div class="sheet">
+
+<header class="banner">
+  <h1>{{heading}}</h1>
+  <p>{{subheading}}</p>
+</header>
+
+<nav class="bar">
+{{nav}}
+  <span class="stamp">{{stamp}}</span>
+</nav>
+{{sub}}
+
+<div class="cols">
+
+<aside class="side">
+{{side}}
+</aside>
+
+<main class="main">
+{{main}}
+</main>
+
+</div>
+
+<footer class="foot">
+<nav class="footnav" aria-label="About this site">
+  <a href="{{root}}site.html">About this site</a> |
+  <a href="{{root}}changelog.html">Changelog</a> |
+  <a href="{{root}}sitemap.html">Site map</a> |
+  <a href="{{root}}rss.xml">RSS</a>
+</nav>
+{{foot}}
+</footer>
+
+</div>
+</body>
+</html>

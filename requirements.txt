@@ -1,0 +1,4 @@
+# For scripts/build.py (the arXiv script needs nothing beyond Python itself)
+markdown>=3.5
+Pillow>=10.1
+pypdfium2>=4.0

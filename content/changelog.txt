@@ -1,0 +1,4 @@
+# The site's changelog. One entry per line: the date, a space, then what changed.
+# HTML links are fine. The newest three also appear under "What's new" on the home page.
+
+2026-12-04 The Site is born!

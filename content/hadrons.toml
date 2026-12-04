@@ -1,0 +1,344 @@
+# The hadron of the day, and the particle zoo page.
+#
+# One [[hadron]] block each. The build picks one per day, in a shuffled order
+# that changes every year. Values are rounded from the Particle Data Group's
+# Review of Particle Physics; check pdg.lbl.gov before relying on a digit.
+#
+# quarks: write antiquarks with "bar", e.g. "u dbar". Use spaces between quarks.
+# For mixtures, write the whole thing as you'd like it shown.
+# Either lifetime or width (or both) may be given.
+# family is worked out from the spin (mesons have whole-number spin, baryons
+# half-integer); set family = "Exotic" for tetraquarks, pentaquarks and the like.
+
+[[hadron]]
+name = "Charged pion"
+symbol = "π⁺"
+quarks = "u dbar"
+mass = "139.57 MeV"
+jp = "0⁻"
+lifetime = "2.60 × 10⁻⁸ s"
+decays = "μ⁺ ν_μ (99.99%)"
+discovered = "1947"
+fact = "Predicted by Yukawa in 1935 as the carrier of the force between nucleons, and found in cosmic rays twelve years later."
+
+[[hadron]]
+name = "Neutral pion"
+symbol = "π⁰"
+quarks = "(u ubar − d dbar)/√2"
+mass = "134.98 MeV"
+jp = "0⁻"
+lifetime = "8.4 × 10⁻¹⁷ s"
+decays = "γγ (98.8%)"
+discovered = "1950"
+fact = "Its decay to two photons runs through the chiral anomaly, and the measured rate is one of the cleanest checks that quarks come in three colours."
+
+[[hadron]]
+name = "Charged kaon"
+symbol = "K⁺"
+quarks = "u sbar"
+mass = "493.68 MeV"
+jp = "0⁻"
+lifetime = "1.24 × 10⁻⁸ s"
+decays = "μ⁺ ν_μ (63.6%), π⁺ π⁰ (20.7%)"
+discovered = "1947"
+fact = "Kaons were the first strange particles: made easily in strong interactions, but slow to decay, which is what earned strangeness its name."
+
+[[hadron]]
+name = "Long-lived neutral kaon"
+symbol = "K⁰_L"
+quarks = "mostly (d sbar − s dbar)/√2"
+mass = "497.61 MeV"
+jp = "0⁻"
+lifetime = "5.12 × 10⁻⁸ s"
+decays = "π± e∓ ν (40.6%), π± μ∓ ν (27.0%), 3π⁰ (19.5%)"
+discovered = "1956"
+fact = "In 1964 Cronin and Fitch caught it decaying to two pions about once in five hundred times. That rare decay was the first sign of CP violation."
+
+[[hadron]]
+name = "Eta meson"
+symbol = "η"
+quarks = "mix of u ubar, d dbar, s sbar"
+mass = "547.86 MeV"
+jp = "0⁻"
+width = "1.31 keV"
+decays = "γγ (39.4%), 3π⁰ (32.6%), π⁺π⁻π⁰ (23.0%)"
+discovered = "1961"
+fact = "Every one of its strong decays is forbidden or suppressed, which is why such a heavy meson is so narrow."
+
+[[hadron]]
+name = "Eta prime"
+symbol = "η′(958)"
+quarks = "mostly s sbar with u ubar and d dbar"
+mass = "957.78 MeV"
+jp = "0⁻"
+width = "0.188 MeV"
+decays = "π⁺π⁻η (42.5%), ρ⁰γ (29.5%), π⁰π⁰η (22.4%)"
+discovered = "1964"
+fact = "Far heavier than its octet partners. Its extra mass comes from the axial anomaly of QCD, the U(1) problem that took a decade to solve."
+
+[[hadron]]
+name = "Rho meson"
+symbol = "ρ(770)"
+quarks = "(u ubar − d dbar)/√2 for the neutral one"
+mass = "775 MeV"
+jp = "1⁻"
+width = "149 MeV"
+decays = "ππ (about 100%)"
+discovered = "1961"
+fact = "So broad it lives only about 4 × 10⁻²⁴ s, barely the time light takes to cross a proton."
+
+[[hadron]]
+name = "Omega meson"
+symbol = "ω(782)"
+quarks = "(u ubar + d dbar)/√2"
+mass = "782.66 MeV"
+jp = "1⁻"
+width = "8.68 MeV"
+decays = "π⁺π⁻π⁰ (89.2%), π⁰γ (8.3%)"
+discovered = "1961"
+fact = "In nuclear physics its exchange gives the short-range repulsion that keeps nucleons from collapsing into each other."
+
+[[hadron]]
+name = "Phi meson"
+symbol = "φ(1020)"
+quarks = "s sbar"
+mass = "1019.46 MeV"
+jp = "1⁻"
+width = "4.25 MeV"
+decays = "K⁺K⁻ (49.1%), K⁰_L K⁰_S (33.9%)"
+discovered = "1962"
+fact = "It prefers kaons, with barely any energy to spare, over three pions with plenty. That preference is the OZI rule at work."
+
+[[hadron]]
+name = "J/psi"
+symbol = "J/ψ(1S)"
+quarks = "c cbar"
+mass = "3096.9 MeV"
+jp = "1⁻"
+width = "92.6 keV"
+decays = "hadrons (87.7%), e⁺e⁻ (5.97%), μ⁺μ⁻ (5.96%)"
+discovered = "1974"
+fact = "Found the same week at SLAC and Brookhaven, which is why it has two names. Its discovery, the November Revolution, made the charm quark real."
+
+[[hadron]]
+name = "D meson"
+symbol = "D⁰"
+quarks = "c ubar"
+mass = "1864.84 MeV"
+jp = "0⁻"
+lifetime = "4.10 × 10⁻¹³ s"
+decays = "K⁻ + anything (54.7%)"
+discovered = "1976"
+fact = "The lightest particle with open charm. D⁰ and its antiparticle mix into each other, an effect first seen in 2007."
+
+[[hadron]]
+name = "B meson"
+symbol = "B⁰"
+quarks = "d bbar"
+mass = "5279.7 MeV"
+jp = "0⁻"
+lifetime = "1.52 × 10⁻¹² s"
+decays = "many; D mesons + anything is most common"
+discovered = "1983"
+fact = "Its lifetime is long enough to see in a detector, so B factories could measure CP violation in its decays in 2001."
+
+[[hadron]]
+name = "Upsilon"
+symbol = "Υ(1S)"
+quarks = "b bbar"
+mass = "9460.3 MeV"
+jp = "1⁻"
+width = "54 keV"
+decays = "hadrons (mostly), τ⁺τ⁻ (2.6%), μ⁺μ⁻ (2.5%)"
+discovered = "1977"
+fact = "Its discovery at Fermilab announced the bottom quark. In heavy-ion collisions its excited states melt in the quark-gluon plasma one by one."
+
+[[hadron]]
+name = "B sub c"
+symbol = "B_c⁺"
+quarks = "c bbar"
+mass = "6274.5 MeV"
+jp = "0⁻"
+lifetime = "5.1 × 10⁻¹³ s"
+decays = "weak decays of either quark"
+discovered = "1998"
+fact = "The only meson made of two different heavy quarks. Either quark can decay first, so it lives shorter than other B mesons."
+
+[[hadron]]
+name = "X(3872)"
+family = "Exotic"
+symbol = "χ_c1(3872)"
+quarks = "c cbar, plus maybe more"
+mass = "3871.65 MeV"
+jp = "1⁺"
+width = "about 1.2 MeV"
+decays = "D⁰ D̄*⁰, J/ψ π⁺π⁻, J/ψ ω"
+discovered = "2003"
+fact = "It sits almost exactly at the D⁰ D̄*⁰ threshold, so it may be a loosely bound molecule of two mesons rather than an ordinary meson."
+
+[[hadron]]
+name = "Sigma meson"
+symbol = "f₀(500)"
+quarks = "unclear"
+mass = "400 to 550 MeV"
+jp = "0⁺"
+width = "400 to 700 MeV"
+decays = "ππ (dominant)"
+discovered = "proposed in the 1950s, disputed until the 2000s"
+fact = "Wider than it is heavy. It was dropped from and restored to the particle tables before its pole was pinned down in the 2000s."
+
+[[hadron]]
+name = "Doubly charmed tetraquark"
+family = "Exotic"
+symbol = "T_cc⁺(3875)"
+quarks = "c c ubar dbar"
+mass = "about 3875 MeV"
+jp = "1⁺ (likely)"
+width = "tens of keV"
+decays = "D⁰ D⁰ π⁺"
+discovered = "2021"
+fact = "Found by LHCb a fraction of an MeV below the D*⁺D⁰ threshold. It is the longest-lived exotic hadron seen so far."
+
+[[hadron]]
+name = "Pentaquark"
+family = "Exotic"
+symbol = "P_cc̄(4312)⁺"
+quarks = "u u d c cbar"
+mass = "4311.9 MeV"
+jp = "not yet known"
+width = "about 10 MeV"
+decays = "J/ψ p"
+discovered = "2019"
+fact = "One of the pentaquarks seen by LHCb in Λ_b decays. Its mass, just below Σ_c D̄ threshold, hints at a baryon–meson molecule."
+
+[[hadron]]
+name = "Proton"
+symbol = "p"
+quarks = "u u d"
+mass = "938.272 MeV"
+jp = "½⁺"
+lifetime = "never seen to decay"
+decays = "none observed; p → e⁺π⁰ has τ > 2.4 × 10³⁴ years"
+discovered = "1917"
+fact = "Its charge radius from muonic hydrogen (0.84 fm) disagreed with older electron measurements for a decade: the proton radius puzzle."
+
+[[hadron]]
+name = "Neutron"
+symbol = "n"
+quarks = "u d d"
+mass = "939.565 MeV"
+jp = "½⁺"
+lifetime = "878 s"
+decays = "p e⁻ ν̄_e (100%)"
+discovered = "1932"
+fact = "Measured two ways, its lifetime disagrees: neutrons counted in a beam seem to live about nine seconds longer than neutrons kept in a bottle."
+
+[[hadron]]
+name = "Lambda"
+symbol = "Λ"
+quarks = "u d s"
+mass = "1115.68 MeV"
+jp = "½⁺"
+lifetime = "2.62 × 10⁻¹⁰ s"
+decays = "p π⁻ (64%), n π⁰ (36%)"
+discovered = "1950"
+fact = "Put one inside a nucleus and you get a hypernucleus. Whether neutron stars hold Λs, and how they stay heavy if so, is the hyperon puzzle."
+
+[[hadron]]
+name = "Sigma plus"
+symbol = "Σ⁺"
+quarks = "u u s"
+mass = "1189.37 MeV"
+jp = "½⁺"
+lifetime = "8.02 × 10⁻¹¹ s"
+decays = "p π⁰ (51.6%), n π⁺ (48.3%)"
+discovered = "1953"
+fact = "Its neutral sibling Σ⁰ has the same quarks as the Λ but decays to it by emitting a photon in about 7 × 10⁻²⁰ s."
+
+[[hadron]]
+name = "Xi minus"
+symbol = "Ξ⁻"
+quarks = "d s s"
+mass = "1321.71 MeV"
+jp = "½⁺"
+lifetime = "1.64 × 10⁻¹⁰ s"
+decays = "Λ π⁻ (99.9%)"
+discovered = "1952"
+fact = "Called the cascade, because it decays in steps: first to a Λ, which decays in turn to a nucleon."
+
+[[hadron]]
+name = "Omega minus"
+symbol = "Ω⁻"
+quarks = "s s s"
+mass = "1672.45 MeV"
+jp = "3⁄2⁺"
+lifetime = "8.21 × 10⁻¹¹ s"
+decays = "Λ K⁻ (67.8%), Ξ⁰ π⁻ (23.6%)"
+discovered = "1964"
+fact = "Gell-Mann predicted its mass from the gaps in the baryon decuplet. Finding it at Brookhaven was the triumph of the eightfold way."
+
+[[hadron]]
+name = "Delta"
+symbol = "Δ(1232)"
+quarks = "u u u for Δ⁺⁺"
+mass = "1232 MeV"
+jp = "3⁄2⁺"
+width = "about 117 MeV"
+decays = "N π (99.4%)"
+discovered = "1952"
+fact = "Three identical up quarks with their spins aligned would break the Pauli principle. Fixing that was one of the first arguments for colour."
+
+[[hadron]]
+name = "Roper resonance"
+symbol = "N(1440)"
+quarks = "u u d (or u d d), excited"
+mass = "about 1440 MeV"
+jp = "½⁺"
+width = "about 350 MeV"
+decays = "N π (55 to 75%), N π π"
+discovered = "1964"
+fact = "The first excited state of the nucleon, and it comes in lighter than the quark model says it should. Its nature is still argued about."
+
+[[hadron]]
+name = "Lambda(1405)"
+symbol = "Λ(1405)"
+quarks = "u d s, or a K̄N molecule"
+mass = "1405.1 MeV"
+jp = "½⁻"
+width = "50.5 MeV"
+decays = "Σ π (100%)"
+discovered = "1961"
+fact = "It may be two states, not one: chiral dynamics puts two poles in this region, one coupling mostly to K̄N and one to Σπ."
+
+[[hadron]]
+name = "Lambda c"
+symbol = "Λ_c⁺"
+quarks = "u d c"
+mass = "2286.46 MeV"
+jp = "½⁺"
+lifetime = "2.03 × 10⁻¹³ s"
+decays = "p K⁻ π⁺ (6.3%), and many more"
+discovered = "1975"
+fact = "The lightest charmed baryon. In heavy-ion collisions there are more of them relative to D mesons than in proton collisions, a sign of quarks combining in the plasma."
+
+[[hadron]]
+name = "Doubly charmed Xi"
+symbol = "Ξ_cc⁺⁺"
+quarks = "u c c"
+mass = "3621.6 MeV"
+jp = "½⁺ (expected)"
+lifetime = "2.6 × 10⁻¹³ s"
+decays = "Λ_c⁺ K⁻ π⁺ π⁺"
+discovered = "2017"
+fact = "The first doubly heavy baryon established, by LHCb. Its two charm quarks act almost like a single heavy diquark."
+
+[[hadron]]
+name = "Lambda b"
+symbol = "Λ_b⁰"
+quarks = "u d b"
+mass = "5619.6 MeV"
+jp = "½⁺"
+lifetime = "1.47 × 10⁻¹² s"
+decays = "Λ_c⁺ + anything (mostly)"
+discovered = "1991"
+fact = "The lightest bottom baryon, and the parent in which LHCb found the first pentaquarks in 2015."
