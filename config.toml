@@ -2,14 +2,14 @@
 # nightly run will use the new settings. No code changes needed.
 
 # arXiv listings to read. Full list: https://arxiv.org/category_taxonomy
-categories = ["nucl-th"]
+categories = ["nucl-th", "quant-ph", "nucl-ex", "astro-ph.HE", "astro-ph.SR"]
 
 # Also read papers cross-listed into these categories from elsewhere.
 include_cross_lists = true
 
 # A paper needs at least this interest score to be picked
 # (people you follow are always picked).
-min_score = 5
+min_score = 3
 
 # At most this many interest matches per day, best first.
 max_matches = 12
@@ -27,4 +27,20 @@ big_names = [
 # ignores case and only matches whole words: "island" finds "islands" but
 # not "islander". Negative weights push papers down.
 [keywords]
-
+# nuclear structure
+"nuclear structure" = 3
+"shell model" = 3
+"shell evolution" = 4
+"magic number" = 3
+"isomer" = 3
+"deformation" = 2
+"ab initio" = 3
+"effective field theory" = 3
+"coupled cluster" = 3
+"energy density functional" = 3
+"mass measurement" = 3
+# nuclear astrophysics
+"r-process" = 4
+"nucleosynthesis" = 3
+"neutron star" = 2
+"equation of state" = 3

@@ -1,9 +1,220 @@
 {
  "date": "2026-12-04",
- "scanned": 14,
+ "scanned": 179,
  "categories": [
-  "nucl-th"
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.SR"
  ],
  "followed": [],
- "matched": []
+ "matched": [
+  {
+   "id": "2612.04617",
+   "link": "https://arxiv.org/abs/2612.04617",
+   "title": "Quasi-normal modes, gravitational-wave response, and tidal deformability of neutron stars with a piecewise van der Waals-polytropic equation of state",
+   "authors": [
+    "S. D. Campos",
+    "P. H. F. Arruda"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "gr-qc",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "We study quadrupolar quasi-normal modes ($f$ and $p_1$-$p_3$) of $1.4 M_\\odot$ neutron stars described by a piecewise van der Waals-polytropic equation of state, together with their normalized gravitational-wave response, static tidal deformability, and conditional electromagnetic energy scales. We compare two representative configurations with $M_{\\max}\\simeq 2 M_\\odot$ but distinct internal stratification: a larger-radius star with a broad core-crust transition layer (Regime 1) and a more compact star with a narrow layer (Regime 2). The fundamental modes lie at $1.4$-$1.7$ kHz and damp within a fraction of a second, whereas the pressure modes are far longer-lived and do not shift uniformly with compactness. A sensitivity analysis shows that the transition layer acts as a nearly discontinuous density jump, whose placement shifts the low-order $p$-mode frequencies by up to $\\sim 10$-$12\\%$ and can reverse the $p_2$ ordering between the two regimes. The fundamental modes carry the largest normalized radiative amplitudes, and finite signal durations or an additional transition-weighted damping channel suppress the spectral dominance of the long-lived pressure modes, differently in Regime 1 and Regime 2. The tidal deformabilities differ by approximately a factor of two, primarily due to variations in compactness: Regime 1 is disfavored by GW170817, while Regime 2 is marginally above its $90\\%$ upper bound. The electromagnetic energy scales remain dependent on the assumed coupling and conversion efficiency.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 10.0
+  },
+  {
+   "id": "2612.04528",
+   "link": "https://arxiv.org/abs/2612.04528",
+   "title": "Neutrinoless double beta decay: an Effective Field Theory perspective",
+   "authors": [
+    "Luigi Coraggio",
+    "Jordy de Vries",
+    "Heiko Hergert",
+    "Emanuele Mereghetti",
+    "Saori Pastore"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-lat",
+    "nucl-ex",
+    "nucl-th"
+   ],
+   "cross": true,
+   "abstract": "Neutrinoless double beta ($0\\nu\\beta\\beta$) decay is one of the most sensitive probes of lepton number violation (LNV), and the only probe that could test the Majorana nature of the light neutrinos in the foreseeable future. Its observation would shed light on the origin of neutrino masses, on the baryon asymmetry of the Universe, and on physics beyond the Standard Model (BSM). With next-generation experiments aiming at half-life sensitivities of $10^{28}$ yr, the interpretation of $0\\nu\\beta\\beta$ searches requires a framework that accommodates generic LNV mechanisms and yields decay rates with controlled hadronic and nuclear uncertainties. In this chapter we show how a tower of effective field theories (EFTs) provides such a framework. We organize BSM sources of LNV in the Standard Model EFT and match them onto chiral EFT to construct the hadronic LNV interactions and the $0\\nu\\beta\\beta$ transition operators. We discuss how non-perturbative descriptions of QCD, such as lattice QCD, are needed to determine the short-distance coupling constants in the transition operators, and review the status of such determinations. We then discuss the progress of ab initio nuclear many-body methods towards nuclear matrix elements with quantified uncertainties. Finally, we describe how this end-to-end description connects $0\\nu\\beta\\beta$ experiments to other probes of neutrino and BSM physics, and how combining isotopes and observables can help disentangle the underlying LNV mechanism.",
+   "followed": [],
+   "hits": [
+    "ab initio",
+    "effective field theory"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": "2612.05612",
+   "link": "https://arxiv.org/abs/2612.05612",
+   "title": "Skyrmion-admixed neutron stars: Radial stability and observational constraints",
+   "authors": [
+    "L. M. Becerra",
+    "A. Castillo",
+    "R. V. Lobato",
+    "Jose F. Rodriguez-Ruiz"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "Can a gravitating SU(2) soliton coupled to nuclear matter only through the metric form part of a viable neutron star, that is, one that is radially stable and consistent with current observations? Einstein--Yang--Mills solitons, which have no flat-space counterpart, do not generate viable configurations. In this work, we show that the $B=1$ Skyrme hedgehog, whose size is fixed in flat space and whose topological charge protects it, does generate viable neutron stars. The soliton has anisotropic stress which follows from the action, satisfies all pointwise energy conditions, and propagates no superluminal perturbations. We solve the coupled fluid--soliton radial problem, and find that the marginal mode, a genuine mixture of both components, coincides with the maximum mass in the tested sequences. Labelling the soliton by its flat-space mass $M_{\\rm Sk}$ and size $L_0$, the tracked static branch ends near $M_{\\rm Sk}\\simeq0.16\\,\\Msun\\,(L_0/\\mathrm{km})$. Below this, the soliton lowers the maximum mass by $(1.1$--$1.2)\\,M_{\\rm Sk}$, contracts a $1.4\\,\\Msun$ star by up to $0.8$~km, and reduces its tidal deformability by $17$--$20\\%$ already for $M_{\\rm Sk}\\simeq0.04\\,\\Msun$. A Bayesian analysis of PSR J0740+6620, PSR J0030+0451 and GW170817, marginalised over the equation of state, finds these stars consistent with current data: solitons with masses up to $0.13$--$0.17\\,\\Msun$, depending on the PSR J0030+0451 hot-spot model, cannot be excluded, and such a soliton lowers the maximum mass by about $0.2\\,\\Msun$ and the tidal deformability of a $1.4\\,\\Msun$ star by tens of percent. Current observations therefore allow an admixed Skyrmion that changes the star substantially, not just a vanishing one.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.06217",
+   "link": "https://arxiv.org/abs/2612.06217",
+   "title": "Microlensing black holes from Gaia Data Release 4",
+   "authors": [
+    "Zofia Kaczmarek",
+    "{\\L}ukasz Wyrzykowski",
+    "Mauritz Wicker",
+    "Katarzyna Kruszy\\'{n}ska",
+    "Krzysztof A. Rybicki"
+   ],
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.SR"
+   ],
+   "cross": true,
+   "abstract": "Gaia Data Release 4 (DR4) has provided a rich dataset of time-resolved photometric and astrometric measurements. We revisit the 28 microlensing events designated as dark remnant (neutron star or black hole) lens candidates in the Gaia DR4 microlensing catalogue with an in-depth analysis. We perform joint fits to time-series photometric and astrometric data from Gaia DR4. Equipped with the full DR4 catalogue, we analyse possible alternative explanations for observed signals, such as intrinsic variability, blending, and crowding effects. We find that Izanamisia, the lens of the GaiaDR4-ULENS-0826 event, is a black hole with a mass of $5.44^{+0.82}_{-0.70} M_\\odot$. After the black hole OB110462, this is the second unambiguous discovery and mass measurement of an isolated dark stellar remnant. We also report on three strong black hole candidates ('silver sample') with median inferred masses of $8.5-13.1 M_\\odot$ and significant astrometric microlensing signal. Four further candidates constitute the 'bronze sample'; they have inferred masses consistent with black hole or neutron star lenses ($1.9-4.9 M_\\odot$) and significant astrometric signal, although the lower quality of their available data warrants a careful analysis accounting for potential contamination. We discuss the lenses in detail and propose how their mass constraints can be tightened with follow-up observations as well as incorporating archival data.",
+   "followed": [],
+   "hits": [
+    "mass measurement",
+    "neutron star"
+   ],
+   "score": 5.0
+  },
+  {
+   "id": "2612.04513",
+   "link": "https://arxiv.org/abs/2612.04513",
+   "title": "Unveiling the Extreme Radio Variability of Neutron Star X-ray Binary Hercules X-1",
+   "authors": [
+    "Teresa Panurach",
+    "Chin-Ping Hu",
+    "Walter W. Golay",
+    "Kristen C. Dage",
+    "Richard M. Plotkin",
+    "Alexandra J. Tetarenko",
+    "Evangelia Tremou",
+    "Isabella Molina",
+    "Malu Sudha"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "cross": false,
+   "abstract": "Hercules X-1 (Her X-1) is an intermediate mass neutron star X-ray binary showing a super-orbital period in its X-ray light curves, due to its precessing, warped accretion disk. A recent 2018 study revealed Her X-1 to be observable in the radio for the first time. We report our initial results of the radio monitoring campaign of Her X-1 with NRAO's Karl G. Jansky Very Large Array from 2024--2026. The source exhibits radio variability ranging from non-detections (<17 uJy) up to ~170 uJy, which is 4 times brighter than originally reported in 2018. We present multiple radio spectral indices and confirm that Her X-1's radio emission is consistent with a compact jet (a flat measurement of alpha from -0.05 to -0.25). However, we find that Her X-1's radio behavior does not strongly correlate with the X-ray flux states (as revealed by monitoring from the MAXI satellite), as is typically observed in X-ray binaries. We postulate that the precessing, warped accretion disk in Her X-1 may be obscuring any clear connection between the accretion flow and jet outflow.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.04765",
+   "link": "https://arxiv.org/abs/2612.04765",
+   "title": "Nuclear pasta in neutron stars: 3D quantum simulations at large scale",
+   "authors": [
+    "Nikolai N. Shchechilin",
+    "Wouter Ryssens",
+    "Nicolas Chamel",
+    "Stephane Goriely"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "A vast nuclear pasta mantle residing beneath a neutron star's crust has long been predicted but remains unconfirmed, as its abundance and emergence depend heavily on the theoretical framework used. To address this, we perform fully self-consistent quantum-mechanical simulations on three-dimensional periodic grids. Our key advance is scale: we probe particle numbers and simulation volumes previously accessible only to classical molecular-dynamics approaches. We show that a reliable determination of the pasta hierarchy requires both quantum effects and sufficiently large volumes containing multiple repetitions of each structure. The resulting sequence is dominated by a hexagonal lattice of spatially modulated spaghetti and nearly planar lasagna configurations. We find that the pasta mantle replaces approximately 25% of the crust by mass.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.05690",
+   "link": "https://arxiv.org/abs/2612.05690",
+   "title": "Elastic energy and torsional oscillations in strongly magnetized neutron star crusts with superheavy nuclei",
+   "authors": [
+    "Bin Hong",
+    "ZhongZhou Ren"
+   ],
+   "categories": [
+    "nucl-th",
+    "astro-ph.HE"
+   ],
+   "cross": false,
+   "abstract": "Superheavy nuclei (SHN) may form a layer near neutron drip in a strongly magnetized neutron star. How much of the outer crust elastic energy capacity resides in this layer, and how does the resulting rigidity profile affect torsional oscillations? Using liquid drop nuclear masses and Landau quantized electron states, we calculate equilibrium sequences with SHN composition (SHN-full) and without it (No-SHN). We apply the same Coulomb crystal elastic law to both sequences and solve for purely elastic torsional modes confined to the outer crust. We find that an SHN layer leads to a substantial elastic energy storage and torsional frequency enhancement. For a 1.4M neutron star of radius 12km at 4.4x10^18G, the SHN layer occupies 29.5% of the outer crust thickness but accounts for 66.9% of its elastic energy capacity. The torsional fundamental frequency increases from f_20=81.13Hz and f_30=128.28Hz to 125.10Hz and 197.82Hz, both with about 54.2% relative enhancement. These results suggest that magnetically induced SHN layers are not merely compositional features, but may affect elastic energy storage and torsional oscillation spectrum.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.04418",
+   "link": "https://arxiv.org/abs/2612.04418",
+   "title": "Efficient Modeling of Nuclei Through Coupling of Proton and Neutron Wavefunctions",
+   "authors": [
+    "Oliver Gorton"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "This thesis describes a nuclear shell model code which aims for a significant reduction in computer resource usage while retaining accuracy of results as compared to numerically exact solutions. I begin with an introduction to the configuration interaction and shell model calculations. I then motivate the need for a proton-neutron decomposition of the Hamiltonian, and present evidence for the viability of such a decomposition to reduce the size of the model space, through three different studies. The first is a series of calculations of proton-neutron entanglement entropy, a relatively novel approach in shell model calculations. Entanglement entropy measures the distribution of wavefunction coefficients, and thus the viability of truncation of a model space. These calculations study the strength and origin of the isospin dependence of the proton-neutron entanglement entropy. The second is a toy model that attempts to reproduce the entanglement entropy properties of realistic nuclear calculations. The third is a strength function decomposition of exact wavefunctions in an explicit proton-neutron formalism. Finally, I discuss a code to calculate nuclear wave-functions by a coupling of proton and neutron wave-functions which are calculated beforehand by an existing interacting shell model code. Results and convergence properties of this code are provided and discussed.",
+   "followed": [],
+   "hits": [
+    "shell model"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.04492",
+   "link": "https://arxiv.org/abs/2612.04492",
+   "title": "Entanglement asymmetry from replica wormholes",
+   "authors": [
+    "Francesco Benini",
+    "Ohad Mamroud",
+    "Neil Talwar",
+    "Michele Tortora",
+    "Paul Veltman"
+   ],
+   "categories": [
+    "hep-th",
+    "cond-mat.stat-mech",
+    "gr-qc",
+    "quant-ph"
+   ],
+   "cross": true,
+   "abstract": "Exact global symmetries are widely believed to be forbidden in quantum gravity. We investigate their nonperturbative violation within effective field theory by computing the entanglement asymmetry of Hawking radiation in two-dimensional Jackiw-Teitelboim gravity coupled to conformal matter and external reservoirs. Although the perturbative theory possesses a global $\\mathrm{U}(1)$ symmetry, replica wormholes produce nonvanishing radiation asymmetry after the Page time, demonstrating that the exact Hamiltonian cannot preserve the symmetry. At late times, the asymmetry exhibits universal logarithmic growth, in agreement with predictions from Page's model. Our computation leads to an island prescription for symmetry-averaged density matrices. The associated island is nested within the ordinary island, suggesting a geometric manifestation of the conditional expectation implementing symmetry averaging.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 3.0
+  }
+ ]
 }

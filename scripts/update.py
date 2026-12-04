@@ -3,6 +3,7 @@
 
     python scripts/update.py                       # fetch from arXiv
     python scripts/update.py --feed-file feed.xml  # use a saved feed (for testing)
+    python scripts/update.py --explain             # show every paper's score and why; saves nothing
 
 Each day becomes one JSON file, data/arxiv/YYYY-MM-DD.json. scripts/build.py
 turns those files into the arXiv daily page and its archive.
@@ -123,10 +124,14 @@ KEEP = ("id", "link", "title", "authors", "categories", "cross", "abstract", "fo
 
 
 def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):   # titles have symbols a Windows terminal can't always print
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--config", default=ROOT / "config.toml", type=Path)
     ap.add_argument("--feed-file", type=Path, help="read a saved RSS feed instead of fetching")
     ap.add_argument("--force", action="store_true", help="redo a day that is already saved")
+    ap.add_argument("--explain", action="store_true",
+                    help="list every paper with its score and the reason, then stop without saving")
     args = ap.parse_args()
 
     cfg = tomllib.loads(args.config.read_text(encoding="utf-8"))
@@ -135,6 +140,17 @@ def main() -> int:
 
     if not papers or day is None:
         print("No new listings in the feed (weekend or holiday). Nothing to do.")
+        return 0
+    if args.explain:
+        followed, matched = pick(papers, cfg)
+        picked = {p["id"] for p in followed + matched}
+        print(f"{day}: {len(papers)} papers in {', '.join(cfg['categories'])}. "
+              f"Picked {len(picked)} (min_score = {cfg.get('min_score', 5)}).\n")
+        for p in sorted(papers, key=lambda p: (-bool(p["followed"]), -p["score"])):
+            mark = "PICK" if p["id"] in picked else "    "
+            why = ("by " + ", ".join(p["followed"])) if p["followed"] else \
+                  (", ".join(p["hits"]) if p["hits"] else "no keywords matched")
+            print(f"{mark} {p['score']:>5g}  {p['title'][:70]}\n             {why}")
         return 0
     out = DATA / f"{day.isoformat()}.json"
     if out.exists() and not args.force:
