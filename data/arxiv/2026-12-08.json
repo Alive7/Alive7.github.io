@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-08",
+ "scanned": 264,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.SR"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.10188",
+   "link": "https://arxiv.org/abs/2612.10188",
+   "title": "Does gravity modify the equation of state inside neutron stars? A local-observer calculation for Dirac fermions",
+   "authors": [
+    "Luis F. Benique",
+    "Jos\\'e C. Jim\\'enez"
+   ],
+   "categories": [
+    "hep-ph",
+    "astro-ph.HE",
+    "gr-qc",
+    "hep-th",
+    "nucl-th"
+   ],
+   "cross": true,
+   "abstract": "The equation of state of neutron-star matter is almost always computed in flat space and then inserted into the general-relativistic structure equations. We test this practice by quantizing Dirac fermions on a static, spherically symmetric star in Painlev\\'e-Gullstrand coordinates, in which space is flat and gravity enters through a lapse and a shift function fixed by the metric. The Dirac Hamiltonian acquires a Hermitian term proportional to the shift, and in the local-density approximation the single-particle energy depends on the angle between the momentum and the radial direction. We show that the grand partition function is exactly the flat-space one once the temperature and the chemical potentials are replaced by their Tolman-Klein redshifted values, for any mass, temperature and composition. The whole dependence on the shift is a Lorentz boost between the freely falling frame and the static fluid, so the pressure in local variables is the flat one, and the result does not depend on the slicing or on the tetrad because the partition function involves only the Killing generator of time translations. For degenerate neutron matter, $npe$ matter in $\\beta$ equilibrium, polytropes, the MIT bag model and the Walecka model, the Tolman--Oppenheimer--Volkoff and radial-pulsation problems are therefore the standard ones. We also show how spurious effects linear in the shift arise when the radial momentum is replaced by its modulus or when the lapse is set to one inside matter. Our calculation puts the equivalence-principle argument of Harrison, Thorne, Wakano and Wheeler and the general proof of Li {\\it et al.} on an explicit field-theoretic footing.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.10636",
+   "link": "https://arxiv.org/abs/2612.10636",
+   "title": "Study of the astrophysical S-factor and the rate of proton radiative capture by 21Na reaction with the use of ab initio based approach",
+   "authors": [
+    "D. M. Rodkin",
+    "Yu. M. Tchuvil'sky"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "The theoretical study of proton radiative capture by 21 Na reaction with the use of ab initio based Cluster Channel Orthogonal Functions Method was performed. In the framework of this investigation astrophysical S-factor from E=0 to 1.2 MeV and reaction rate up to 0.5 GK were obtained. The influence of individual bound states, resonances, and electromagnetic transitions in 21Na on the values of the astrophysical S-factor and the reaction rate of 20 Ne(p, {\\gamma})21 Na reaction was analyzed in the framework of this study. The results significantly refine the generally accepted estimates of these reactions rate in the low-temperature region.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.10954",
+   "link": "https://arxiv.org/abs/2612.10954",
+   "title": "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+   "authors": [
+    "Dae Ik Kim",
+    "Gyeongbin Park",
+    "Hee-Suk Cho",
+    "Chang-Hwan Lee"
+   ],
+   "categories": [
+    "nucl-th",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "The tidal deformability of neutron stars, first constrained by the binary neutron star merger GW170817, provides a direct probe of the dense matter equation of state. In this work, we construct neutron star equations of state from three relativistic mean field parameter sets, Liu, NL3, and QMC, and examine how well they can be distinguished through the binary tidal deformability $\\tilde{\\Lambda}$ with the second-generation LIGO A$+$ and the third-generation Einstein Telescope. The posterior probability density functions of $\\tilde{\\Lambda}$ are obtained for a GW170817-like signal using Fisher matrix analysis with the TaylorF2 waveform. For LIGO A$+$, only the NL3 posterior is clearly separated, while those of Liu and QMC are only marginally resolved; with the Einstein Telescope the posteriors become much narrower and all three equations of state are mutually distinguishable. Taking the Liu-QMC pair as the limiting case, the two models can be distinguished at the $1\\sigma$ level out to approximately 100 Mpc with LIGO A$+$, whereas the Einstein Telescope extends this range to approximately 700 Mpc.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.08246",
+   "link": "https://arxiv.org/abs/2612.08246",
+   "title": "I Don't Think It's Gonna Be a Long, Long Time: Short Gamma-Ray Burst Observations Allow for Early Neutron Star Mergers",
+   "authors": [
+    "Sanika Khadkikar",
+    "Floor S. Broekgaarden",
+    "Michael Zevin"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA"
+   ],
+   "cross": false,
+   "abstract": "Short gamma-ray bursts are thought to originate predominantly from binary neutron star mergers. Thus, the star formation histories of their host galaxies can constrain the delay time distribution (DTD), the distribution of times between progenitor star formation and merger. The DTD is commonly modeled as a power law truncated below a minimum delay time, and the minimum delay previously inferred from short gamma-ray burst hosts is in apparent tension with the rapid mergers needed for early $r$-process enrichment. We analyze 68 well-localized short gamma-ray bursts and their host galaxies using five parametric DTD models and a flexible Gaussian process model. Parametric models with comparable Bayesian evidence predict DTDs that differ by orders of magnitude below $\\sim$100 Myr, showing that the inferred minimum delay depends strongly on the assumed functional form. With the Gaussian process, we infer that a fraction $0.17^{+0.20}_{-0.14}$ of binary neutron star mergers occur within 150 Myr of progenitor star formation. At longer delay times, the DTD is reasonably described by a power law with slope $\\alpha = -1.46^{+0.28}_{-0.29}$, shallower than but still consistent with that inferred under a truncated power law. At shorter delay times the DTD is weakly constrained, but the observations permit rapidly merging binaries that a truncated power law excludes. Overall, our work shows that short gamma-ray burst host observations alone do not rule out binary neutron star mergers as a source of early $r$-process enrichment.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.08722",
+   "link": "https://arxiv.org/abs/2612.08722",
+   "title": "Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves",
+   "authors": [
+    "Yong-Jia Huang"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "Understanding the QCD phase structure at low temperature and high baryon density is an open problem in modern physics. In this paper, we synthesize recent progress on this problem through data-driven equation-of-state inference and numerical-relativity simulations of binary neutron star mergers. By formulating non-parametric inference as a variational problem, constructing the statistical equation of state continuously from the nuclear crust to the perturbative QCD regime is straightforward. Supporting $\\sim 2\\,M_\\odot$ neutron stars while reaching the asymptotically soft quark limit requires a sound-speed peak followed by extended softening, naturally producing a generalized quark--hadron crossover. Multi-messenger observations strongly favor this crossover over two-phase Maxwell matching in microscopic parity-doublet and NJL models (with a log Bayes factor $\\Delta\\ln\\mathcal{Z} \\equiv \\ln\\mathcal{Z}_{\\mathrm{crossover}} - \\ln\\mathcal{Z}_{\\mathrm{Maxwell}} = +7.20 \\pm 0.28$)), yielding physically reasonable parameters, with a large chiral-invariant nucleon mass ($M_0 \\sim 830\\,\\mathrm{MeV}$) and a moderate pairing gap ($\\Delta_{\\mathrm{CFL}} \\sim 90\\,\\mathrm{MeV}$). Although the maximum mass of a non-rotating neutron star strongly affects the stiffness of matter near and beyond the neutron-star core density, it cannot be directly measured by observations. Instead, its dynamical effects appear in binary neutron star mergers. Post-merger kilohertz gravitational waves can resolve degeneracies in the core, suggesting that rapid stiffening from the crossover lowers the dominant peak frequency $f_2$, in contrast to the softening from strong first-order transitions.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.09177",
+   "link": "https://arxiv.org/abs/2612.09177",
+   "title": "Rotational regimes of magnetic field relaxation in newborn neutron stars and their gravitational-wave signatures",
+   "authors": [
+    "Raj Kishor Joshi",
+    "William Cook",
+    "Brynmor Haskell",
+    "Sebastiano Bernuzzi"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "We investigate the evolution of unstable poloidal magnetic field configurations in rotating neutron stars using three-dimensional general relativistic magnetohydrodynamic simulations, focusing on how rotation modulates the growth and saturation of the Tayler instability. We identify two distinct evolutionary regimes determined by the competition between the Alfv\\'en crossing timescale and the rotation period. In the magnetically dominated regime, where the Alfv\\'en timescale is shorter than the rotation period, the Tayler instability drives rapid field decay. The surviving field is a weak, poloidal-dominated configuration. In the rotationally dominated regime, the Coriolis force lengthens the instability timescale and differential winding amplifies the toroidal field to a level comparable to or exceeding the poloidal component, producing a long-lived, strongly axisymmetric configuration. The separation is also imprinted on the magnetic energy spectra, the harmonic content of the field, its helicity budget, and in stellar oscillation modes. The magnetically dominated regime is also the stronger gravitational wave emitter on dynamical timescales, with the instability exciting the stronger fundamental quasi-radial and quadrupole modes, their overtones, and rotationally supported inertial modes, and driving them into the nonlinear regime where phase-locked combination frequencies appear. These mode signatures make newly born magnetars promising targets for next-generation gravitational wave observatories.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.10460",
+   "link": "https://arxiv.org/abs/2612.10460",
+   "title": "The coldest neutron star bounds the flux of grand-unified magnetic monopoles",
+   "authors": [
+    "Bharat Kumar"
+   ],
+   "categories": [
+    "nucl-th",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "Magnetic monopoles that catalyze nucleon decay heat the stars that retain them. We use the ultraviolet luminosity limit of PSR J2144$-$3933 to constrain their Galactic flux. At $10^{10}$ GeV the stellar dipole increases the surface impact rate by about two orders of magnitude, but the heating bound at this mass depends on long-term retention. At $10^{17}$ GeV, if the captured monopoles survive, a flux at the extended Parker bound requires a catalysis rate eight to ten orders of magnitude below the reference strong-interaction rate.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.11510",
+   "link": "https://arxiv.org/abs/2612.11510",
+   "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+   "authors": [
+    "Cui-Yuan Dai",
+    "Yu-Han Yang",
+    "Xiang-Yu Wang",
+    "Eleonora Troja",
+    "Yi-Yun Huang",
+    "Jian-He Zheng",
+    "Bing Zhang",
+    "Hua-Li Li",
+    "Dong Xu",
+    "Li-Ping Xin",
+    "Zi-Pei Zhu",
+    "Ailing Wang",
+    "Tao An",
+    "Zhi-Ping Jin",
+    "Qinyu Wu",
+    "Ignacio P\\'erez-Garc\\'ia",
+    "Siyu Wu",
+    "Alberto J. Castro-Tirado",
+    "Maria Gritsevich",
+    "Ruo-Yu Liu",
+    "Yuan Liu",
+    "Zi-Gao Dai",
+    "Xue-Feng Wu",
+    "Weimin Yuan",
+    "Qiu-Ju Huang",
+    "Hai-Wu Pan",
+    "Wenfeng Wen",
+    "Jiahua Wu"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "cross": false,
+   "abstract": "Neutron star mergers are established gravitational-wave sources and progenitors of short-duration gamma-ray bursts (GRBs). As the GRB jet propagates through the merger ejecta, it deposits energy into the surrounding material, inflating a hot cocoon. Unlike the narrowly collimated jet, cocoon cooling emission is visible over a much wider range of viewing angles, offering a promising early electromagnetic counterpart to gravitational-wave events, especially for off-axis observers. Here we report the detection of an unusually short ($\\sim$20-second) soft X-ray transient by Einstein Probe (EP), EP251021b, accompanying a weak, untriggered GRB. The transient is well outside the stellar body of the putative host galaxy at $z\\simeq0.196$, while no underlying galaxy is detected in deep imaging at the transient position. The large offset between the X-ray transient and the host galaxy supports a neutron star merger origin for the transient. The unusually short duration of the X-ray emission and the low energetics in the gamma-ray emission (an isotropic-equivalent energy of $E_{\\gamma,\\rm iso}\\simeq3.8\\times10^{49}$ erg) point to a cocoon origin for the X-ray transient. Our results demonstrate that soft X-ray monitors, such as EP, can detect early electromagnetic counterparts of neutron star mergers, thereby rapidly localizing these events and enabling multi-messenger follow-up observations.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.08590",
+   "link": "https://arxiv.org/abs/2612.08590",
+   "title": "Measuring the diffuse baryon fraction with a 3$\\times$2-point analysis of fast radio bursts, galaxies, and cosmic microwave background lensing",
+   "authors": [
+    "Dao-Hong Zhai",
+    "F. Y. Wang",
+    "Z. G. Dai"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.HE"
+   ],
+   "cross": true,
+   "abstract": "Fast radio bursts (FRBs) provide a direct probe of the ionized baryons along cosmological sightlines through their dispersion measures (DMs). Cross-correlation between FRBs and tracers of large-scale structure offers an independent way to constrain $f_{\\mathrm{diffuse}}$, an effective fraction of cosmic baryons in the diffuse intergalactic and halo-associated gas. In this paper, we measure the angular cross-power spectrum between CHIME FRB DMs and DESI Legacy Imaging Surveys luminous red galaxies (LRGs) in three tomographic redshift bins. The high number density and redshift information of the LRG sample allow the foreground DM field to be densely traced and tomographically separated. We combine the DM-galaxy cross-spectrum with the galaxy auto-spectrum and the cross-spectrum between galaxies and CMB lensing in a 3$\\times$2-point analysis, which calibrates the halo occupation distribution and the matter clustering amplitude. We introduce baryon acoustic oscillation (BAO) data and the Big Bang nucleosynthesis (BBN) prior to reduce degeneracies with cosmological parameters. We measure the three angular power spectra using a catalog-based pseudo-$C_\\ell$ estimator, calculate their full joint Gaussian covariance, and model them under the Limber approximation. A joint eleven-parameter Markov chain Monte Carlo (MCMC) analysis over $70 \\leq \\ell < 731$ yields $f_{\\mathrm{diffuse}} = 0.614^{+0.423}_{-0.420}$. Our analysis provides a proof of concept for a multi-tracer framework that combines FRB DMs, galaxies, CMB lensing, BAO, and BBN information to reduce degeneracies and constrain the diffuse ionized baryon fraction. Uncertainties in host contributions and FRB redshift distributions remain key limitations.",
+   "followed": [],
+   "hits": [
+    "nucleosynthesis"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.10218",
+   "link": "https://arxiv.org/abs/2612.10218",
+   "title": "Explicit $\\Delta(1232)$ excitation in inclusive electron-$^{12}$C scattering",
+   "authors": [
+    "Seung-il Nam",
+    "Chang Ho Hyun",
+    "Hana Gil",
+    "K. S. Kim"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "We study inclusive electron scattering on $^{12}$C from the quasielastic (QE) peak through the $\\Delta(1232)$ region, treating the resonance as an explicit excitation channel, $\\gamma^*N\\to\\Delta\\to\\pi N$, rather than as a renormalization of the nucleon form factors. Both channels are folded with the same single-particle momentum distributions from the Korea-IBS-Daegu-SKKU energy density functional and are normalization-tested in the free-nucleon limit, reproducing the Rosenbluth cross section to a relative $3\\times10^{-5}$ and the photoabsorption peak implied by the adopted photocouplings to within $0.1\\%$. With the $\\gamma^*N\\Delta$ vertex constrained by magnetic-dipole dominance, the resonance normalization reproduces the free photocouplings to within $6\\%$ and is fixed at its free-space value. With no adjustment of any overall normalization, the one-body baseline accounts for $86$--$97\\%$ of the measured cross section at the QE maximum at four kinematics with $E\\simeq2$ GeV. Two deficits remain: in the dip region ($\\omega\\simeq0.25$--$0.40$ GeV) the calculation lies $29$--$44\\%$ below the data, and in the resonance region the free-space $N\\to\\Delta$ transition form factor accounts for only $55$--$66\\%$ of the effective resonance strength inferred within the one-body framework ($61$--$71\\%$ if the motion of the struck nucleon is kept). Both are of the size expected from two-body currents and nonresonant pion production, which the baseline does not contain.",
+   "followed": [],
+   "hits": [
+    "energy density functional"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.11481",
+   "link": "https://arxiv.org/abs/2612.11481",
+   "title": "Investigation of a proposed isomeric state in ${}^{158}$Pm",
+   "authors": [
+    "S. Waniganeththi",
+    "A. M. Rogers",
+    "F. G. Kondev",
+    "C. J. Lister",
+    "D. E. M. Hoff",
+    "S. P. Byrne",
+    "M. P. Carpenter",
+    "P. Chowdhury",
+    "J. A. Clark",
+    "P. A. Copp",
+    "E. J. Gass",
+    "D. J. Hartley",
+    "T. Lauritsen",
+    "S. Lopez-Caceres",
+    "S. T. Marley",
+    "E. A. McCutchan",
+    "A. J. Mitchell",
+    "G. E. Morgan",
+    "C. Morse",
+    "C. M\\\"uller-Gatermann",
+    "W. Reviol",
+    "G. Savard",
+    "D. Seweryniak",
+    "K. Sharma",
+    "M. Siciliano",
+    "Y. Zhu"
+   ],
+   "categories": [
+    "nucl-ex"
+   ],
+   "cross": false,
+   "abstract": "Isomeric states in nuclei along the $r$-process nucleosynthesis path are important as they can influence final isotopic abundances. Specifically, for the odd-odd nucleus ${}^{158}\\mathrm{Pm}$, there are discrepancies between recent experiments and theoretical expectations. To resolve these issues the $A=158$ isobars of Sm, Pm, and Nd were investigated via $\\beta$-decay spectroscopy conducted at the CARIBU facility at Argonne National Laboratory and using the X-Array coupled to the SATURN decay tape station. The results show that a previously reported 121-keV $\\gamma$ ray associated with an isomer in ${}^{158}\\mathrm{Pm}$ is actually a decay from a short-lived excited state that is directly populated by the $\\beta$ decay of ${}^{158}\\mathrm{Nd}$. In combination with other recent experiments, the information from this study strongly constrains the structure of the nuclei in the neutron-rich $A=158$ decay chain.",
+   "followed": [],
+   "hits": [
+    "nucleosynthesis"
+   ],
+   "score": 3.0
+  }
+ ]
+}
