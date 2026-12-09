@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-09",
+ "scanned": 196,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.SR"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.13270",
+   "link": "https://arxiv.org/abs/2612.13270",
+   "title": "Revisiting the maximum size of neutron star mountains",
+   "authors": [
+    "Rajesh Maiti",
+    "Nikolai Shchechilin",
+    "Nicolas Chamel",
+    "Debarati Chatterjee"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "cross": false,
+   "abstract": "The maximum non-axisymmetric deformation in neutron stars or the size of so-called ``mountains\", is among the crucial questions that determine the detectability of the resulting continuous gravitational wave emission. Previous studies derived important estimates for the maximum sustainable quadrupolar deformation within Newtonian and general relativistic frameworks, while more recent works rectified the boundary conditions at the fluid-elastic interfaces. Here, we revise the formation of mountains within a general relativistic framework using realistic crustal composition and equation of state, while ignoring the possible appearance of a nuclear-pasta mantle. Specifically, we introduce a novel approach that follows the progressive growth of yielded regions and consistently accounts for the evolving liquid-solid boundaries. This method enables us to determine the maximum sustainable deformation beyond the initial crustal fracture. The resulting ellipticities exceed previous estimates by more than two orders of magnitude, and can therefore modify the expected gravitational wave signal, improving the prospects for detection with next-generation instruments. We also demonstrate how future measurements could reveal valuable insights into the mechanisms responsible for mountain formation in neutron stars.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.11885",
+   "link": "https://arxiv.org/abs/2612.11885",
+   "title": "Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger",
+   "authors": [
+    "Kenta Kiuchi",
+    "Joaquin Pelle",
+    "Alexis Reboul-Salze",
+    "Yuichiro Sekiguchi",
+    "Masaru Shibata"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "We report a black hole spin-down via the Blandford-Znajek mechanism in a fully general relativistic neutrino-radiation transfer magnetohydrodynamics simulation of a binary neutron star merger employing a grid spacing of $12.5~{\\rm m}$. The seed magnetic field amplified by the Kelvin-Helmholtz instability at the merger grows to a large-scale field via the transverse cascade of the magnetorotational instability inside a massive accretion torus around a black hole formed at $\\approx 25~{\\rm ms}$ after the merger. The large-scale magnetic field drives a relativistic Poynting flux with the isotropic-equivalent luminosity of $\\sim 10^{50}$--$10^{51}~{\\rm erg/s}$, and the magnetic-field line penetrating the black-hole horizon spins down the black hole. The black-hole spin-down rate, the outgoing Poynting flux luminosity, and the outgoing angular momentum flux luminosity measured on the horizon are consistent with an analytical estimate within factors of $4$, $4$, and $2$, respectively.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.12685",
+   "link": "https://arxiv.org/abs/2612.12685",
+   "title": "Comment on \"The dark companion of J0008+0128 need not be a supermassive neutron star\"",
+   "authors": [
+    "Xinlin Zhao",
+    "Song Wang",
+    "Xiaohong Yang",
+    "Jifeng Liu"
+   ],
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.HE"
+   ],
+   "cross": false,
+   "abstract": "Recently, Stevenson (2026) suggested that the dark companion of J0008+0128 need not be a supermassive neutron star. In this comment, we present a more comprehensive analysis of the masses of the visible star and the neutron star in J0008+0128. Based on the APOKASC-3 sample, we find that DistMass, as used by Stevenson (2026), systematically underestimates the masses of giants. Therefore, for an individual giant, the gravitational mass derived from well-calibrated atmospheric parameters is more reliable than the DistMass estimate. In addition, using the {\\it Gaia} DR4 epoch astrometry, we performed a joint fit of the astrometric and RV data, obtaining an inclination of $\\sim$94$^{\\rm o}$ and a neutron star mass of $1.7$--$2.5\\,M_{\\odot}$, with a best estimate of $2\\pm0.1\\,M_{\\odot}$. Consequently, J0008+0128 remains a strong candidate for hosting a supermassive neutron star.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.12867",
+   "link": "https://arxiv.org/abs/2612.12867",
+   "title": "The Role of Accretion Feedback in Common Envelope Evolution",
+   "authors": [
+    "Ze-Lin Wei",
+    "Yong Shao",
+    "Yu-Dong Nie",
+    "Xiang-Dong Li"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR"
+   ],
+   "cross": false,
+   "abstract": "The common-envelope (CE) phase is a crucial but poorly understood stage in binary evolution, acting as a key formation pathway for close binaries and gravitational-wave sources. In this paper, we conduct one-dimensional hydrodynamical simulations using MESA to model CE evolution in a binary initially containing a $1.4 M_\\odot$ neutron star and a $12 M_\\odot$ zero-age main-sequence star. We model the orbital evolution using a drag-force prescription and prescribe accretion feedback (AF) based on a reference accretion rate inferred from the local flow, with hydrogen and helium recombination included in the equation of state. AF initially heats and expands the gas surrounding the neutron star, thereby reducing the local density, accretion rate, and hydrodynamic drag. Our eight-model sequence shows that this coupling can slow the inspiral while reducing the total heat deposited in the envelope. Six years into the simulated CE evolution, the orbital separation in the intermediate-feedback model is nearly five times that in the no-feedback model, although including the transfer of orbital angular momentum to the envelope could change this ratio. Accretion initially raises the cumulative heat input, but by this age the reduction in drag heating exceeds the added accretion heat. AF thus links accretion heating to subsequent orbital dissipation through its effect on the envelope's structure.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.13434",
+   "link": "https://arxiv.org/abs/2612.13434",
+   "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation",
+   "authors": [
+    "Kouhei Nakaji",
+    "Alex Zook",
+    "J\\'er\\^ome F. Gonthier",
+    "Al\\'an Aspuru-Guzik"
+   ],
+   "categories": [
+    "quant-ph",
+    "cs.LG",
+    "physics.chem-ph"
+   ],
+   "cross": false,
+   "abstract": "Fault-tolerant quantum algorithms for chemistry need an initial state with high overlap with the target state. Current methods build that state for one molecule at a time, from a classical solution of that same molecule or from a per-molecule quantum optimization. In this paper, we propose Overlapotron, a model that predicts the initial-state preparation circuit of an unseen molecule from the molecule alone, with no target state and no per-molecule optimization at test time. An equivariant molecular-orbital encoder feeds heads whose output size follows the molecule while the learned weights stay fixed. We show transfer in two regimes. On exact state-vector targets, the heads emit unitary coupled cluster with singles and doubles (UCCSD) and coupled exchange operator (CEO) circuits. On density matrix renormalization group (DMRG) matrix product state (MPS) targets computed at a fixed bond dimension, we introduce the brickwall family, whose overlap with an MPS contracts as a tensor network, so training scales past the state-vector limit. One brickwall model trained on 25,877 QM7 states of at most 88 qubits transfers to QM9 targets of 90 to 112 qubits. Its predicted circuits exceed the overlap of a target-aware non-variational benchmark that compiles each target state directly, at 84% of its T count and 19% of its T depth. On held-out hydrogen chains of 68 to 100 qubits, the margin over the benchmark averages 5x and grows to 8x on the longest chain. Two new datasets of 30,000 CASCI state vectors and 7,165 DMRG matrix product states, with a 25,877-state geometry sweep, support the training.",
+   "followed": [],
+   "hits": [
+    "coupled cluster"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.11943",
+   "link": "https://arxiv.org/abs/2612.11943",
+   "title": "Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust",
+   "authors": [
+    "F. D'Antona",
+    "F. Dell'Agli",
+    "P. Ventura",
+    "R. Maiolino",
+    "R. Gilli",
+    "F. Calura",
+    "X. Ji",
+    "A. P. Milone",
+    "M. Tailo",
+    "E. Vesperini",
+    "A. F. Marino"
+   ],
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.SR"
+   ],
+   "cross": true,
+   "abstract": "Signatures of extreme proton-capture processing in the spectra of high-z systems evoke processing sites similar to those acting during the formation of the second population stars in galactic globular clusters (GC). A high N/O traces these reactions in some galaxies at high redshift and in a fraction of little red dots (LRD), but the recent detection of an Al - Mg anti correlation in four very low metallicity LRDs at z about 7, if confirmed, provides stronger evidence of the connection with nucleosynthesis sites alike those in forming GC. We show that these anomalous abundances are consistent with the nucleosynthesis in the envelopes of massive asymptotic giant branch (AGB) stars at [Fe/H] about -2.5. The coevolution of a nuclear star cluster (NSC) with its central accreting supermassive black hole (SMBH) predicts that these systems collect N-rich gas, processed by hot bottom burning, lost in low velocity winds by the AGB stars of the NSC. This simple scenario helps to identify the source of both the neutral gas and dust necessary to reproduce the spectral shape in models in which LRDs trace a phase of accreting SMBH evolution seen through an equatorial neutral dense gas and dust structure. The evolution of the carbon abundance in the composition of the AGB ejecta in evolving NSC systems may be the key element of the end of the LRDs stage, fixing its whole timescales to about 300 Myr from the last star formation burst.",
+   "followed": [],
+   "hits": [
+    "nucleosynthesis"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.13419",
+   "link": "https://arxiv.org/abs/2612.13419",
+   "title": "Observation of lattice superfluidity in the 3D attractive fermionic Hubbard model",
+   "authors": [
+    "De-Zhi Zhu",
+    "Yan-Song Zhu",
+    "Yu-Feng Song",
+    "Yu-Xuan Wang",
+    "Hao-Nan Sun",
+    "Si-Yuan Chen",
+    "Chi Zhang",
+    "Dan-Jun Zhang",
+    "Bo-Xuan Wu",
+    "Zhi-Jie Fan",
+    "Yuan-Yao He",
+    "Qijin Chen",
+    "Youjin Deng",
+    "Xing-Can Yao",
+    "Yu-Ao Chen",
+    "Jian-Wei Pan"
+   ],
+   "categories": [
+    "cond-mat.quant-gas",
+    "cond-mat.str-el",
+    "cond-mat.supr-con",
+    "quant-ph"
+   ],
+   "cross": true,
+   "abstract": "The attractive fermionic Hubbard model (FHM) provides a fundamental framework for pairing and superfluidity in lattice fermions. It captures the crossover physics from Bardeen-Cooper-Schrieffer (BCS) superfluidity to Bose-Einstein condensation (BEC) and offers insights into high-temperature superconductivity. Yet realizing and identifying this superfluid phase has long remained a central goal of the field, requiring ultralow temperature in a large, homogeneous fermionic Hubbard system and a probe capable of detecting superfluidity. Here we meet these requirements and present compelling evidence for lattice superfluidity in a three-dimensional (3D) attractive Hubbard system, across a broad range of interaction strengths and in both hole- and particle-doped regimes. By precisely measuring the temperature dependence of the doublon fraction, we observe a pronounced V-shaped dip at weak to intermediate interaction strengths. This dip marks the entry into a critical regime slightly above the superfluid transition, where preformed fermion pairs develop short-range phase coherence. The subsequent low-temperature evolution of the doublon fraction---a rapid rise that slows slightly near the lowest accessible temperatures---reflects the system crossing the transition and entering the superfluid phase. With increasing interaction strength, the V-shaped dip weakens progressively, revealing the BCS-BEC crossover. These observations are corroborated by determinantal quantum Monte Carlo calculations. Our results establish fermionic superfluidity on a lattice, enabling the quantum simulation of strongly correlated superconductors.",
+   "followed": [],
+   "hits": [
+    "BCS-BEC crossover"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.13512",
+   "link": "https://arxiv.org/abs/2612.13512",
+   "title": "Radiative Neutron Capture on $^{16}$O from a Microscopic Self-Energy beyond the Mean Field",
+   "authors": [
+    "T. Dieu Thuy",
+    "N. Hoang Tung",
+    "N. Hoang Phuc",
+    "T. V. Nhan Hao"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "A microscopic self-energy beyond the mean field, without adjusted parameters, is applied to direct neutron capture. One particle-vibration coupling self-energy, computed on the radial mesh for six Skyrme interactions, gives the bound states and the $d_{3/2}$ resonance of $^{17}$O and the $^{16}$O$(n,\\gamma)^{17}$O cross sections. The 30 keV Maxwellian-averaged cross section is 30.4--34.3 $\\mu$b for three interactions, within the measured nonresonant $32.4\\pm3.2$ $\\mu$b. The $1d_{5/2}$ orbit is overbound by 0.9--1.6 MeV, as in an \\textit{ab initio} self-energy, which explains the excess of its asymptotic normalization.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.13676",
+   "link": "https://arxiv.org/abs/2612.13676",
+   "title": "All Gates in the Two-Qutrit Dual-Unitary Hierarchy",
+   "authors": [
+    "Mateo C\\'ardenes Wuttig",
+    "John Sous",
+    "Grace M. Sommers"
+   ],
+   "categories": [
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "Dual-unitary circuits, which remain unitary when space and time are exchanged, are exactly solvable minimal models of quantum chaos. A complete parametrization of their gates is only known for qubits, which lack the perfect two-site gates that maximally scramble local quantum information. Here we obtain one for qutrits, proving that, up to local rotations, every two-qutrit dual-unitary gate falls into one or more of three classes: perfect, a SWAP composed with an embedded controlled gate, or self-dual. We also find every gate in the hierarchy of generalized dual unitarity, which ends at the fifth level for qutrits and at the third for qubits. These parametrizations constrain the dynamics of the corresponding circuits: they determine sufficient conditions for mixing and bound how fast operators spread.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 3.0
+  }
+ ]
+}
