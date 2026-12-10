@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-10",
+ "scanned": 149,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.SR"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.13835",
+   "link": "https://arxiv.org/abs/2612.13835",
+   "title": "Multiwavelength constraints on a massive neutron star and its magnetosphere",
+   "authors": [
+    "Chun Huang"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "Neutron-star cores reach densities where quantum chromodynamics may permit a phase transition to deconfined quark matter. Radius measurements at known masses, particularly for massive neutron stars, constrain the dense-matter equation of state and can test this possibility. Relativistic effects imprint stellar mass and radius on X-ray pulsations from surface hot spots. Magnetospheric currents are thought to heat these spots, linking their distribution to the magnetic geometry probed by radio polarization and gamma rays. Here we jointly model X-ray pulses and radio polarization of the two-solar-mass pulsar PSR J0740+6620, linking surface heating to currents in a force-free magnetosphere. Radio polarization restricts the field geometry, excluding large-radius solutions permitted by X-rays alone. We infer an equatorial radius of $11.6\\pm0.6$ km, reducing the probability of a radius above 14 km from 18\\% to 0.1\\% and halving the upper credible limit on pressure at three times nuclear saturation density. However, two tightly constrained magnetic configurations remain. Three-dimensional force-free simulations of representative geometries predict gamma-ray peak separations of 0.464 and 0.482 cycles. The Fermi-LAT measurement of $0.4622\\pm0.0029$ cycles strongly favors the first configuration, without entering the joint inference. Multiwavelength observations thus link a dense-matter constraint to an independently testable reconstruction of the pulsar magnetosphere.",
+   "followed": [],
+   "hits": [
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.14157",
+   "link": "https://arxiv.org/abs/2612.14157",
+   "title": "Constraining the Transition from Neutron Star to Black Hole Formation",
+   "authors": [
+    "Andrea Ceja",
+    "Anarya Ray",
+    "Vicky Kalogera"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "Features of the remnant population inferred from gravitational-wave (GW) observations inform our understanding of the formation mechanisms of black holes (BHs) and neutron stars (NSs) in binary mergers. In particular, the shape of the mass spectrum in the transition region between the heaviest NS and the lightest BH is sensitive to the underlying supernova explosion mechanism and the uncertain transition of their stellar progenitors. Theoretical models predict the remnant mass distribution using different supernova explosion mechanisms; reconstructing features in the remnant--progenitor relationship can constrain these mechanisms. In this work, we present a new approach to analyzing the GW mass spectrum and show how we can empirically constrain the critical progenitor mass below which remnants are predominantly NSs. We demonstrate how the drop in the merger rate density from the NS peak to the BH plateau in the measured GW mass spectrum can be used to place a quantitative upper limit on the first transition mass between progenitors that predominantly produce NSs and those that produce BHs in abundance.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.14179",
+   "link": "https://arxiv.org/abs/2612.14179",
+   "title": "A Fractional Power Law for Binary Neutron Star Tides",
+   "authors": [
+    "Hisham Anwer"
+   ],
+   "categories": [
+    "nucl-th",
+    "astro-ph.HE"
+   ],
+   "cross": false,
+   "abstract": "A sharp phase transition in dense matter predicts two linked crossings in the tidal deformability of a neutron star binary. At fixed mass ratio the heavier star reaches the threshold first as the chirp mass increases, followed by the lighter star. We derive the stellar law behind this pattern on a connected stable branch. Comparing stars at the same gravitational mass removes the regular shift along the dilute sequence and leaves a tidal contribution cubic in the core radius. For a nonzero coefficient, the residual grows as the three halves power of the mass excess above threshold. The threshold star and the density jump fix the coefficient and thereby fix both crossing amplitudes. As the crossings approach equal masses, the binary tidal contrast at the threshold chirp mass scales as $(1-4\\eta)^{3/4}$ for a nonzero onset coefficient, where $\\eta$ is the symmetric mass ratio. Independent integrations recover the predicted coefficient within $0.30\\%$ for two SFHo sequences. A curvature estimator at two mass steps resolves both sharp crossings and quantifies their suppression by pressure rounding.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.13912",
+   "link": "https://arxiv.org/abs/2612.13912",
+   "title": "Optimal preparation of W states by fractional revival on symmetric spin junctions",
+   "authors": [
+    "Luc\\'ia Morey",
+    "Rafael I. Nepomechie",
+    "Christino Tamon",
+    "Luc Vinet"
+   ],
+   "categories": [
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "We use fractional revival on symmetric spin junctions to prepare W states among distant qubits, starting from any of them. Revival on the ends requires simultaneous periodicity, up to individual phases, of two effective chains. Symmetry and unitarity limit balanced sharing in one period to four ends. Local phase gates between periods overcome this bound without changing the couplings. The least number of periods equals the optimal query count for exact Grover search. Hahn junctions attain it for any number and length of the arms, with phase gates between periods on the launching qubit only.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.13920",
+   "link": "https://arxiv.org/abs/2612.13920",
+   "title": "Programmable multiports from fractional revival on spin junctions",
+   "authors": [
+    "Luc\\'ia Morey",
+    "Rafael I. Nepomechie",
+    "Christino Tamon",
+    "Luc Vinet"
+   ],
+   "categories": [
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "Permanently coupled spin networks offer a natural means of processing quantum information across distant qubits through their free evolution. We study junctions formed by connecting $m$ identical XX chains to a common hub. An excitation initially localized at any end revives on the ends if and only if two effective chains, corresponding to an arm and its extension by the hub, exhibit simultaneous periodicity, up to individual phases. We solve the associated inverse spectral problem in closed form using Hahn polynomials. At each revival, the junction implements a permutation-invariant quantum multiport. Interleaving revivals with local phase gates makes this multiport fully programmable: for $m\\geq3$, any unitary transformation in the single-excitation subspace of the ends can be implemented, provided the revival operator is not proportional to the identity. A single revival can generate a balanced W state only for $m\\leq4$. This limitation transcends the junction architecture, following from symmetry and unitarity in any network whose symmetry group acts two-transitively on the target sites. Local phase gates overcome this bound, enabling the generation of balanced W states from any end in the minimum number of revival periods, as well as perfect routing between arbitrary ends, a beam splitter of adjustable ratio between any two ends of a four-arm junction, and first-order cancellation of timing errors. For a junction with three arms of two sites each, we predict a W-state preparation time of 50 ns with a maximum coupling strength of $2\\pi\\times10$ MHz, and obtain numerically a mean fidelity of 0.977 under 5% static disorder.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.14266",
+   "link": "https://arxiv.org/abs/2612.14266",
+   "title": "Separating mean-field and correlated spectral-function contributions with realistic correlated nucleon kinematics in the NuWro and NEUT event generators",
+   "authors": [
+    "Rwik Dharmapal Banerjee",
+    "Jake McKean"
+   ],
+   "categories": [
+    "hep-ph",
+    "nucl-th"
+   ],
+   "cross": true,
+   "abstract": "We present spectral functions (SFs) of $^{12}$C, $^{16}$O, and $^{40}$Ar in which the mean-field (MF) and correlated (CORR) contributions are calculated and stored separately. We implement these SFs in the NuWro and NEUT Monte Carlo event generators. The MF component is obtained from relativistic mean-field calculations and resolved shell by shell. The CORR component follows the convolution model, allowing the CORR partner nucleon to be sampled conditionally on the struck nucleon's momentum and removal energy, rather than imposing strict back-to-back kinematics. The SFs are benchmarked against inclusive $(e,e')$ scattering data, providing a description comparable to that of previously available SFs. We then compare against exclusive CC$1\\mu2p0\\pi$ measurements from MicroBooNE and a monoenergetic missing-energy measurement from JSNS$^{2}$. In MicroBooNE, realistic partner sampling increases the selected cross section by 7% in NuWro and 2% in NEUT, although these effects are smaller than the differences between the generators. In contrast, the JSNS$^{2}$ comparison reveals consistent effects of the partner treatment in both generators, particularly around the two-nucleon threshold. These results demonstrate that the impact of realistic SRC modeling is observable-dependent and highlight the potential of missing-energy measurements to constrain them. The framework presented here provides a flexible basis for improving nuclear structure and correlated-nucleon kinematics in neutrino event generators, as required by the precision of next-generation experiments.",
+   "followed": [],
+   "hits": [
+    "nuclear structure"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.15028",
+   "link": "https://arxiv.org/abs/2612.15028",
+   "title": "Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate",
+   "authors": [
+    "Linqing Peng",
+    "Huanchen Zhai",
+    "Tianyu Zhu",
+    "Garnet Kin-Lic Chan"
+   ],
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.supr-con",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "cross": true,
+   "abstract": "Dynamical mean-field theory (DMFT) calculations of correlated materials usually start from a downfolded low-energy model, whose construction depends on the choice of localized orbitals. In the infinite-layer nickelates, this choice alone has been found to change the correlation contribution to the quasiparticle mass enhancement by as much as a factor of three. Here, we examine the localization dependence of an ab initio full-cell formulation of DMFT, in which the impurity contains all orbitals of the unit cell and interacts through the bare Coulomb interaction, avoiding the construction of a low-energy model. Using four localization schemes for LaNiO$_2$, we find that the correlation contribution to the mass enhancement of the Ni $3d_{x^2-y^2}$-derived band is much reduced, and varies by only 4-11%. A much larger dependence appears when the active space of the impurity solver is too small, and it is largely removed once the active space contains the strongly correlated Ni $3d$ and O $2p$ degrees of freedom. Our results suggest that much of the localization dependence seen in downfolded DFT+DMFT originates from the truncation of the correlated space. Within a full-cell treatment, this supports the standard chemical choice of a complete active space spanning the valence orbitals involved in bonding, whose adequacy can be checked in practice by monitoring convergence.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 3.0
+  }
+ ]
+}
