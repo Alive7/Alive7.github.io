@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-11",
+ "scanned": 197,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.SR"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.16201",
+   "link": "https://arxiv.org/abs/2612.16201",
+   "title": "Sampling correlated nucleons in $^{16}$O with flow matching generative model",
+   "authors": [
+    "Jia-Nan Lu",
+    "Yu-Jing Huang",
+    "Long-Gang Pang",
+    "Kai Zhou"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "Correlated nucleon configurations are needed to describe the fluctuating geometry of nuclear collisions. Generative models have demonstrated potential in accelerating Monte Carlo sampling for physical simulations, yet their capability to handle strongly correlated point cloud data, such as atomic nuclei structures, remains unclear, which directly affects their reliability in nuclear physics simulations. Taking the oxygen-16 nucleus as an example, this paper systematically evaluates the performance of generative models-including normalizing flows, diffusion models, and flow matching(FM)-in learning nuclear structures. To construct suitable training data, we developed a Monte Carlo sampler that extracts and reproduces the two- and three-body correlation structures of VMC-based ab initio configurations. By analyzing the single-nucleon distributions, two-nucleon relative-distance densities, and three-nucleon midpoint densities, we find that conventional models face difficulties in precisely reproducing short-range correlations among nucleons. In contrast, Transformer-based flow-matching models are able to effectively capture the underlying patterns of nucleon correlations. The study indicates that the choice of neural network architecture is crucial: the attention mechanism in Transformers provides a key pathway for modeling two-body and three-body correlations. Using the optimized generative model, we achieved a sampling speed improvement of approximately 32 times for nucleon positions. This offers a more efficient solution for Monte Carlo simulations of high-energy nuclear collisions and holds promise for advancing subsequent Bayesian analysis and refined quantitative estimation.",
+   "followed": [],
+   "hits": [
+    "nuclear structure",
+    "ab initio"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.15674",
+   "link": "https://arxiv.org/abs/2612.15674",
+   "title": "Emulating Disk Ejecta from Black Hole - Neutron Star Mergers",
+   "authors": [
+    "Joseph Bardwell",
+    "Rodrigo Fern\\'andez"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "gr-qc",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "The accretion disk that forms in neutron star (NS) mergers is a major source of ejecta for the kilonova transient. Disk outflow production is complex, however, involving multiple physical processes and requiring numerical simulation for long timescales. Here we develop a machine learning emulation approach for disk ejecta, designed for rapid parameter inference from future multimessenger observations. As a first step, we focus on black hole (BH)-NS mergers, and train emulators using two sets of new axisymmetric, long-duration viscous hydrodynamic simulations of disks around BH remnants. The first set consists of $30$ simulations in terms of 3 input parameters, and the second set has $70$ additional simulations for 7 input parameters, in each case covering the plausible range for NS tidal disruption. These two training sets comprise the densest sampling of BH-NS merger disk parameter space to date. The neural network emulator trained on the combined dataset predicts key scalar output quantities (ejected disk fraction, average velocity, average composition) with mean out-of-fold interpolation errors of $3-8\\%$, excluding potentially larger systematic uncertainties. It also sharply reduces computational costs: a single function evaluation requires less than 70 core-$\\mu$s, compared to an average of 1.5 core-years for a full simulation. As a first application, we use the emulator to disentangle the relative importance of input parameters and identify the primary drivers of disk outflow properties. Our results provide a scalable framework for future extensions into higher fidelity modeling of NS merger accretion disks, as well as for the more complex NS-NS merger parameter space.",
+   "followed": [],
+   "hits": [
+    "neutron star"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.15940",
+   "link": "https://arxiv.org/abs/2612.15940",
+   "title": "Quantum computation of $NN$ scattering in 1+1D \\`a la RESOs",
+   "authors": [
+    "Ivan M. Burbano",
+    "Anthony N. Ciavarella",
+    "Thomas R. Richardson",
+    "Ermal Rrapaj",
+    "Ra\\'ul A. Brice\\~no",
+    "Andr\\'{e} Walker-Loud"
+   ],
+   "categories": [
+    "quant-ph",
+    "hep-lat",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 4.0
+  },
+  {
+   "id": "2612.15653",
+   "link": "https://arxiv.org/abs/2612.15653",
+   "title": "Multi-messenger probes of heavy dark matter in intermediate-mass black hole spikes",
+   "authors": [
+    "Roberto Caiozzo",
+    "Takuya Okawa",
+    "Piero Ullio"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "Intermediate mass black holes (IMBHs) wandering in the Galactic halo could be surrounded by dense dark matter (DM) spikes, providing very bright sources of DM annihilation products. Such spikes are particularly promising targets for indirect searches for super heavy DM, since annihilation-induced depletion of their innermost regions can lead to a milder suppression of the signal with increasing DM mass than for conventional targets. We investigate the prospects for detecting gamma-ray and neutrino point sources associated with a Galactic population of IMBHs, modeled using a mock catalogue of Milky Way analogues from the EAGLE simulations, estimating the projected sensitivities of LHAASO and IceCube. Within the adopted population scenario, annihilation cross sections as small as $\\mathcal{O}(10^{-32})\\,{\\rm cm}^3\\,{\\rm s}^{-1}$ can be probed for PeV-scale DM, well below the characteristic partial-wave unitarity benchmark. Gamma-ray searches generally provide the largest reach, while neutrino observations offer complementary sensitivity, particularly to leptonic final states. We discuss the robustness of these results against uncertainties in spike formation and compare them with searches targeting spikes around supermassive black holes. Our findings motivate dedicated multi-messenger searches for this population of exotic sources, opening a new window onto super heavy DM.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 3.0
+  },
+  {
+   "id": "2612.15954",
+   "link": "https://arxiv.org/abs/2612.15954",
+   "title": "$P$-wave isobars in the infinite-volume unitary approach and their analytic continuation",
+   "authors": [
+    "Tao-Ran Hu"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-lat",
+    "nucl-th"
+   ],
+   "cross": true,
+   "abstract": "We examine the implementation of $P$-wave two-body subsystems (isobars) in the infinite-volume unitary approach and its consequences for the analytic continuation of three-body amplitudes. For a helicity-independent isobar propagator constructed from a pure $P$-wave self-energy, unitarity requires the decay vertices in the one-particle-exchange (OPE) kernel to reproduce the same two-body discontinuity. Using a fixed nominal isobar mass to define the longitudinal polarization vectors in these vertices generally violates this requirement when the isobar is moving and the pair invariant mass differs from the nominal mass. The mismatch changes the strength of the longitudinal discontinuity when the isobar's two constituents have equal masses, and also its threshold behavior when their masses differ. Defining the polarization vectors with the actual pair invariant mass $\\sqrt{\\sigma}$ restores the matching but introduces a singularity at $\\sigma=0$. We show how an established energy-dependent cutoff on the spectator momentum, with its endpoint fixed at the two-body threshold in the $\\sigma$ plane, allows these polarization vectors to be used along contours that avoid $\\sigma=0$ and provides a cleaner domain for analytic continuation. A numerical comparison in the $\\pi\\rho$ system illustrates the contour restrictions of fixed-cutoff prescriptions and the improvement obtained with the moving endpoint. Changing the cutoff modifies the integral equation, requiring a consistent refit for quantitative applications. Branch points associated with unstable isobars remain, and OPE singularities still require appropriate contour deformations.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 3.0
+  }
+ ]
+}
