@@ -39,8 +39,8 @@ html { scrollbar-gutter: stable; }
    shown at twice their size. The second repeats below the first for as long as the page goes on. */
 html {
   background:
-    url("img/plasma.png") center top / 1920px 2320px repeat-x,
-    url("img/plasma-below.png") center 2320px / 1920px 1280px repeat,
+    url("img/plasma.png?v=2") center top / 1920px 2320px repeat-x,
+    url("img/plasma-below.png?v=2") center 2320px / 1920px 1280px repeat,
     #0e1844;
   image-rendering: pixelated;
 }
@@ -352,15 +352,15 @@ dl.log dd { margin: 0; }
 .pdg-fact { font: 15px/1.45 var(--serif); margin: 0 0 6px; }
 .pdg-foot { color: var(--soft); margin: 0; }
 
-/* its portrait: a strip of 88px frames. Mixtures have more than one, and flip between them */
+/* its portrait: a strip of square frames. Mixtures have more than one, and flip between them */
 .portrait, .stray {
-  width: 88px;
-  height: 88px;
-  background: 0 0 / auto 88px;
+  width: var(--size);
+  height: var(--size);
+  background: 0 0 / auto 100%;
   image-rendering: pixelated;
   animation: flip calc(var(--n) * 1.3s) steps(var(--n)) infinite;
 }
-@keyframes flip { to { background-position: calc(var(--n) * -88px) 0; } }
+@keyframes flip { to { background-position-x: calc(var(--n) * var(--size) * -1); } }
 .window {
   height: 88px;
   margin: 0 0 8px;
@@ -371,9 +371,12 @@ dl.log dd { margin: 0; }
 }
 .window .portrait { margin: -2px auto; }
 
-/* things in the background that can be clicked. No hover effect, on purpose; the outline is for keyboards */
+/* things in the background that can be clicked. The hadron's rim lights up (the second row
+   of its picture); the top quark does nothing, on purpose. The outlines are for keyboards */
 .stray, .topq { position: absolute; border-radius: 50%; }
 .stray { padding: 0; border: 0; cursor: pointer; }
+.stray { background-size: auto 200%; }
+.stray:hover, .stray:focus-visible { background-position-y: 100%; }
 .topq { left: calc(50% + 470px); top: 138px; width: 40px; height: 40px; }
 .stray:focus-visible, .topq:focus-visible { outline: 1px dotted #b4c3f4; outline-offset: 2px; }
 

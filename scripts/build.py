@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import datetime as dt
 import email.utils
+import hashlib
 import html
 import json
 import random
@@ -111,6 +112,12 @@ def write(path: str, text: str) -> None:
     out.write_text(text, encoding="utf-8")
 
 
+def version(path: Path) -> str:
+    """Goes on the end of a file's address. It changes when the file does, so that browsers
+    never pair a new page with an old copy of the file."""
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
+
+
 # ---------------------------------------------------------------- the page shell
 
 STAMP = ""  # set in main(): "Updated <build date>"
@@ -140,7 +147,7 @@ def page(path: str, key: str, title: str, heading: str, subheading: str, main: s
     site_url = SITE["url"].rstrip("/")
     page_url = site_url + "/" + ("" if path == "index.html" else path)
     write(path, fill(BASE, {
-        "title": esc(title), "root": root, "site_name": esc(SITE["name"]), "head": counter_script(),
+        "title": esc(title), "root": root, "style_version": version(STATIC / "style.css"), "site_name": esc(SITE["name"]), "head": counter_script(),
         "description": esc(description), "site_url": esc(site_url), "page_url": esc(page_url),
         "heading": esc(heading), "subheading": esc(subheading), "nav": nav,
         "stamp": STAMP, "sub": sub_html, "side": side, "main": main, "foot": foot,
@@ -676,13 +683,14 @@ def hadron_rows(h: dict) -> str:
 
 
 def hadron_strip(h: dict, ending: str = "") -> str | None:
-    """CSS for a hadron's pixel portrait: 44px frames side by side, shown at twice the size."""
+    """CSS for a hadron's pixel portrait: square frames side by side, shown at twice the size.
+    The hidden one has a second row, with its rim lit, for when the mouse is on it."""
     path = STATIC / "img" / "hadrons" / f"{h['slug']}{ending}.png"
     if not path.exists():
         return None
     size = path.read_bytes()[16:24]  # width and height, from the PNG header
-    frames = int.from_bytes(size[:4], "big") // int.from_bytes(size[4:], "big")
-    return f"--n:{frames};background-image:url(img/hadrons/{path.name})"
+    width, height = int.from_bytes(size[:4], "big"), int.from_bytes(size[4:], "big") // (2 if ending else 1)
+    return f"--n:{width // height};--size:{2 * height}px;background-image:url(img/hadrons/{path.name}?v={version(path)})"
 
 
 def hadron_portrait(h: dict) -> str:
@@ -700,7 +708,7 @@ def stray_hadron(h: dict | None, day: dt.date, number: int, total: int) -> str:
     if not strip:
         return ""
     x, y = STRAY_SPOTS[day.toordinal() * 3 % len(STRAY_SPOTS)]
-    return f"""<button class="stray" type="button" popovertarget="found" aria-label="Something in the background" style="left:calc(50% + {2 * (x - 480) - 44}px);top:{2 * y - 44}px;{strip}"></button>
+    return f"""<button class="stray" type="button" popovertarget="found" aria-label="Something in the background" style="left:calc(50% + {2 * (x - 480) + 1}px - var(--size) / 2);top:calc({2 * y + 1}px - var(--size) / 2);{strip}"></button>
 <div class="found" id="found" popover role="dialog" aria-label="{esc(h["name"])}">
   <p class="found-bar"><span>Secret {number} of {total}</span><button type="button" popovertarget="found" popovertargetaction="hide" aria-label="Close">×</button></p>{hadron_portrait(h)}
   <p class="pdg-name">{esc(h["name"])}</p>
