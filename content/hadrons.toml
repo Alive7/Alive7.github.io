@@ -7,6 +7,7 @@
 # quarks: write antiquarks with "bar", e.g. "u dbar". Use spaces between quarks.
 # For mixtures, write the whole thing as you'd like it shown.
 # Either lifetime or width (or both) may be given.
+# secret is a second, better fact. It is optional, and isn't shown on the card or in the zoo.
 # family is worked out from the spin (mesons have whole-number spin, baryons
 # half-integer); set family = "Exotic" for tetraquarks, pentaquarks and the like.
 
@@ -20,6 +21,7 @@ lifetime = "2.60 × 10⁻⁸ s"
 decays = "μ⁺ ν_μ (99.99%)"
 discovered = "1947"
 fact = "Predicted by Yukawa in 1935 as the carrier of the force between nucleons, and found in cosmic rays twelve years later."
+secret = "Cancer patients were once treated with beams of negative pions, at Los Alamos and in Switzerland. A pion that stops in a tumour is swallowed by a nucleus, which then blows itself apart."
 
 [[hadron]]
 name = "Neutral pion"
@@ -31,6 +33,7 @@ lifetime = "8.4 × 10⁻¹⁷ s"
 decays = "γγ (98.8%)"
 discovered = "1950"
 fact = "Its decay to two photons runs through the chiral anomaly, and the measured rate is one of the cleanest checks that quarks come in three colours."
+secret = "It is the giveaway that supernova remnants accelerate protons. Those protons hit gas and make neutral pions, and in 2013 the Fermi telescope picked out the gamma rays from their decay in two remnants."
 
 [[hadron]]
 name = "Charged kaon"
@@ -42,6 +45,7 @@ lifetime = "1.24 × 10⁻⁸ s"
 decays = "μ⁺ ν_μ (63.6%), π⁺ π⁰ (20.7%)"
 discovered = "1947"
 fact = "Kaons were the first strange particles: made easily in strong interactions, but slow to decay, which is what earned strangeness its name."
+secret = "It was once thought to be two particles, the τ and the θ, with the same mass and lifetime but decays of opposite parity."
 
 [[hadron]]
 name = "Long-lived neutral kaon"
@@ -53,6 +57,7 @@ lifetime = "5.12 × 10⁻⁸ s"
 decays = "π± e∓ ν (40.6%), π± μ∓ ν (27.0%), 3π⁰ (19.5%)"
 discovered = "1956"
 fact = "In 1964 Cronin and Fitch caught it decaying to two pions about once in five hundred times. That rare decay was the first sign of CP violation."
+secret = "Let a kaon beam fly until every short-lived one has died out, then put a slab of matter in its way. Short-lived kaons come out of the far side."
 
 [[hadron]]
 name = "Eta meson"
@@ -64,6 +69,7 @@ width = "1.31 keV"
 decays = "γγ (39.4%), 3π⁰ (32.6%), π⁺π⁻π⁰ (23.0%)"
 discovered = "1961"
 fact = "Every one of its strong decays is forbidden or suppressed, which is why such a heavy meson is so narrow."
+secret = "It attracts nucleons, so a nucleus might be able to hold one in orbit for a moment. People have been looking for such an eta-mesic nucleus since the 1980s, and nobody has a confirmed one yet."
 
 [[hadron]]
 name = "Eta prime"
@@ -75,6 +81,7 @@ width = "0.188 MeV"
 decays = "π⁺π⁻η (42.5%), ρ⁰γ (29.5%), π⁰π⁰η (22.4%)"
 discovered = "1964"
 fact = "Far heavier than its octet partners. Its extra mass comes from the axial anomaly of QCD, the U(1) problem that took a decade to solve."
+secret = "In a world with infinitely many colours the anomaly that makes it heavy would switch off. With massless quarks it would then be massless too, a ninth Goldstone boson to go with the pions, kaons and eta."
 
 [[hadron]]
 name = "Rho meson"
@@ -86,6 +93,7 @@ width = "149 MeV"
 decays = "ππ (about 100%)"
 discovered = "1961"
 fact = "So broad it lives only about 4 × 10⁻²⁴ s, barely the time light takes to cross a proton."
+secret = "A high-energy photon spends part of its time as a ρ. That is why a nucleus casts a shadow in light that ought to pass straight through it: some of the light arrives as a hadron."
 
 [[hadron]]
 name = "Omega meson"
@@ -97,6 +105,7 @@ width = "8.68 MeV"
 decays = "π⁺π⁻π⁰ (89.2%), π⁰γ (8.3%)"
 discovered = "1961"
 fact = "In nuclear physics its exchange gives the short-range repulsion that keeps nucleons from collapsing into each other."
+secret = "It is almost exactly as heavy as the ρ, so the two interfere. In e⁺e⁻ collisions that cuts a sharp cliff into the side of the broad ρ peak, at the mass of the ω."
 
 [[hadron]]
 name = "Phi meson"
@@ -108,6 +117,7 @@ width = "4.25 MeV"
 decays = "K⁺K⁻ (49.1%), K⁰_L K⁰_S (33.9%)"
 discovered = "1962"
 fact = "It prefers kaons, with barely any energy to spare, over three pions with plenty. That preference is the OZI rule at work."
+secret = "In 2023 the STAR experiment reported that φ mesons from heavy-ion collisions have their spins lined up far more than expected. One explanation is fluctuations of the strong force field itself."
 
 [[hadron]]
 name = "J/psi"
@@ -119,6 +129,7 @@ width = "92.6 keV"
 decays = "hadrons (87.7%), e⁺e⁻ (5.97%), μ⁺μ⁻ (5.96%)"
 discovered = "1974"
 fact = "Found the same week at SLAC and Brookhaven, which is why it has two names. Its discovery, the November Revolution, made the charm quark real."
+secret = "It signed its own name. When an excited ψ decayed to a J/ψ and two pions in SLAC's detector, the four tracks on the event display drew the letter ψ."
 
 [[hadron]]
 name = "D meson"
@@ -130,6 +141,7 @@ lifetime = "4.10 × 10⁻¹³ s"
 decays = "K⁻ + anything (54.7%)"
 discovered = "1976"
 fact = "The lightest particle with open charm. D⁰ and its antiparticle mix into each other, an effect first seen in 2007."
+secret = "Swap its light antiquark from up to down and it lives two and a half times longer. The D⁺ has two ways to decay that end in the same place, and they partly cancel."
 
 [[hadron]]
 name = "B meson"
@@ -141,6 +153,7 @@ lifetime = "1.52 × 10⁻¹² s"
 decays = "many; D mesons + anything is most common"
 discovered = "1983"
 fact = "Its lifetime is long enough to see in a detector, so B factories could measure CP violation in its decays in 2001."
+secret = "In 1987 the B⁰ was caught turning into its own antiparticle much more often than expected. It was an early sign that the top quark had to be very heavy. There is exactly one on this page."
 
 [[hadron]]
 name = "Upsilon"
@@ -152,6 +165,7 @@ width = "54 keV"
 decays = "hadrons (mostly), τ⁺τ⁻ (2.6%), μ⁺μ⁻ (2.5%)"
 discovered = "1977"
 fact = "Its discovery at Fermilab announced the bottom quark. In heavy-ion collisions its excited states melt in the quark-gluon plasma one by one."
+secret = "The same group had announced an Upsilon a year earlier, at 6 GeV. It faded away with more data. The leader was Leon Lederman, so that one is remembered as the Oops-Leon."
 
 [[hadron]]
 name = "B sub c"
@@ -163,6 +177,7 @@ lifetime = "5.1 × 10⁻¹³ s"
 decays = "weak decays of either quark"
 discovered = "1998"
 fact = "The only meson made of two different heavy quarks. Either quark can decay first, so it lives shorter than other B mesons."
+secret = "Lattice QCD got there first. A prediction of its mass was out before the first precise measurement, and the two agreed to within about 20 MeV, or a third of a percent."
 
 [[hadron]]
 name = "X(3872)"
@@ -175,6 +190,7 @@ width = "about 1.2 MeV"
 decays = "D⁰ D̄*⁰, J/ψ π⁺π⁻, J/ψ ω"
 discovered = "2003"
 fact = "It sits almost exactly at the D⁰ D̄*⁰ threshold, so it may be a loosely bound molecule of two mesons rather than an ordinary meson."
+secret = "If it really is a molecule, it is enormous. Its two mesons would sit something like ten femtometres apart, further than from the centre of a lead nucleus to its edge. Halo nuclei work the same way."
 
 [[hadron]]
 name = "Sigma meson"
@@ -186,6 +202,7 @@ width = "400 to 700 MeV"
 decays = "ππ (dominant)"
 discovered = "proposed in the 1950s, disputed until the 2000s"
 fact = "Wider than it is heavy. It was dropped from and restored to the particle tables before its pole was pinned down in the 2000s."
+secret = "It is something like QCD's own Higgs boson: in simple models it is the ripple in the quark condensate, the thing that fills the vacuum and gives nucleons most of their mass."
 
 [[hadron]]
 name = "Doubly charmed tetraquark"
@@ -198,6 +215,7 @@ width = "tens of keV"
 decays = "D⁰ D⁰ π⁺"
 discovered = "2021"
 fact = "Found by LHCb a fraction of an MeV below the D*⁺D⁰ threshold. It is the longest-lived exotic hadron seen so far."
+secret = "Its heavier cousin, with two bottom quarks in place of the charm, should be bound so tightly that only the weak force could break it. Lattice QCD agrees that it exists. Nobody has seen it yet."
 
 [[hadron]]
 name = "Pentaquark"
@@ -210,6 +228,7 @@ width = "about 10 MeV"
 decays = "J/ψ p"
 discovered = "2019"
 fact = "One of the pentaquarks seen by LHCb in Λ_b decays. Its mass, just below Σ_c D̄ threshold, hints at a baryon–meson molecule."
+secret = "There was an earlier one. In 2003 about ten experiments saw a pentaquark called the Θ⁺, and then better data made it vanish. The Particle Data Group called it \"a curious episode in the history of science\"."
 
 [[hadron]]
 name = "Proton"
@@ -221,6 +240,7 @@ lifetime = "never seen to decay"
 decays = "none observed; p → e⁺π⁰ has τ > 2.4 × 10³⁴ years"
 discovered = "1917"
 fact = "Its charge radius from muonic hydrogen (0.84 fm) disagreed with older electron measurements for a decade: the proton radius puzzle."
+secret = "The pressure in the middle of a proton has been estimated from electron scattering at about 10³⁵ pascals, roughly ten times the pressure in the heart of a neutron star."
 
 [[hadron]]
 name = "Neutron"
@@ -232,6 +252,7 @@ lifetime = "878 s"
 decays = "p e⁻ ν̄_e (100%)"
 discovered = "1932"
 fact = "Measured two ways, its lifetime disagrees: neutrons counted in a beam seem to live about nine seconds longer than neutrons kept in a bottle."
+secret = "Slow ones bounce. Drop a very cold neutron onto a mirror and gravity gives it quantised energy levels, like an atom made of a neutron and the Earth. The lowest floats about a hundredth of a millimetre up."
 
 [[hadron]]
 name = "Lambda"
@@ -243,6 +264,7 @@ lifetime = "2.62 × 10⁻¹⁰ s"
 decays = "p π⁻ (64%), n π⁰ (36%)"
 discovered = "1950"
 fact = "Put one inside a nucleus and you get a hypernucleus. Whether neutron stars hold Λs, and how they stay heavy if so, is the hyperon puzzle."
+secret = "It shows which way it was spinning by the direction its proton flies off. In 2017 that revealed that the quark-gluon plasma swirls faster than any other fluid known, at about 10²² per second."
 
 [[hadron]]
 name = "Sigma plus"
@@ -254,6 +276,7 @@ lifetime = "8.02 × 10⁻¹¹ s"
 decays = "p π⁰ (51.6%), n π⁺ (48.3%)"
 discovered = "1953"
 fact = "Its neutral sibling Σ⁰ has the same quarks as the Λ but decays to it by emitting a photon in about 7 × 10⁻²⁰ s."
+secret = "In 2005 three of them were seen decaying to a proton and two muons, and all three muon pairs had the same mass, as if a new particle had made them. LHCb later looked with more data and saw no sign of it."
 
 [[hadron]]
 name = "Xi minus"
@@ -265,6 +288,7 @@ lifetime = "1.64 × 10⁻¹⁰ s"
 decays = "Λ π⁻ (99.9%)"
 discovered = "1952"
 fact = "Called the cascade, because it decays in steps: first to a Λ, which decays in turn to a nucleon."
+secret = "A nucleus can swallow one and turn it, with a proton, into two Λs. In 2001 both were found stuck in the same helium nucleus. The picture is called the Nagara event, after a river near the student who found it."
 
 [[hadron]]
 name = "Omega minus"
@@ -276,6 +300,7 @@ lifetime = "8.21 × 10⁻¹¹ s"
 decays = "Λ K⁻ (67.8%), Ξ⁰ π⁻ (23.6%)"
 discovered = "1964"
 fact = "Gell-Mann predicted its mass from the gaps in the baryon decuplet. Finding it at Brookhaven was the triumph of the eightfold way."
+secret = "It was found by eye. The people at Brookhaven took about 100,000 bubble chamber photographs to catch one, and the track they were looking for is a couple of centimetres long."
 
 [[hadron]]
 name = "Delta"
@@ -287,6 +312,7 @@ width = "about 117 MeV"
 decays = "N π (99.4%)"
 discovered = "1952"
 fact = "Three identical up quarks with their spins aligned would break the Pauli principle. Fixing that was one of the first arguments for colour."
+secret = "It puts a speed limit on the universe. Protons above about 5 × 10¹⁹ eV hit the leftover light of the Big Bang hard enough to make a Δ, and lose energy every time, so few reach us from far away."
 
 [[hadron]]
 name = "Roper resonance"
@@ -298,6 +324,7 @@ width = "about 350 MeV"
 decays = "N π (55 to 75%), N π π"
 discovered = "1964"
 fact = "The first excited state of the nucleon, and it comes in lighter than the quark model says it should. Its nature is still argued about."
+secret = "It is named after a PhD student. David Roper found it in other people's scattering data, and said later that he had spent a lot of time trying to make it go away."
 
 [[hadron]]
 name = "Lambda(1405)"
@@ -309,6 +336,7 @@ width = "50.5 MeV"
 decays = "Σ π (100%)"
 discovered = "1961"
 fact = "It may be two states, not one: chiral dynamics puts two poles in this region, one coupling mostly to K̄N and one to Σπ."
+secret = "Dalitz and Tuan predicted it in 1959, from the way kaons scatter off protons, two years before anyone saw it. That makes it an exotic hadron older than the quark model."
 
 [[hadron]]
 name = "Lambda c"
@@ -320,6 +348,7 @@ lifetime = "2.03 × 10⁻¹³ s"
 decays = "p K⁻ π⁺ (6.3%), and many more"
 discovered = "1975"
 fact = "The lightest charmed baryon. In heavy-ion collisions there are more of them relative to D mesons than in proton collisions, a sign of quarks combining in the plasma."
+secret = "The first sign of it was a single picture: one neutrino event in a bubble chamber at Brookhaven in 1975, at a time when charm itself was only a few months old."
 
 [[hadron]]
 name = "Doubly charmed Xi"
@@ -331,6 +360,7 @@ lifetime = "2.6 × 10⁻¹³ s"
 decays = "Λ_c⁺ K⁻ π⁺ π⁺"
 discovered = "2017"
 fact = "The first doubly heavy baryon established, by LHCb. Its two charm quarks act almost like a single heavy diquark."
+secret = "Two Λ_c baryons could fuse into one of these and a neutron, and release 12 MeV. It is nuclear fusion done with quarks. The version with bottom quarks would release about 138 MeV."
 
 [[hadron]]
 name = "Lambda b"
@@ -342,3 +372,17 @@ lifetime = "1.47 × 10⁻¹² s"
 decays = "Λ_c⁺ + anything (mostly)"
 discovered = "1991"
 fact = "The lightest bottom baryon, and the parent in which LHCb found the first pentaquarks in 2015."
+secret = "In 2025 LHCb saw it decay slightly differently from its antiparticle, by about 2.5%. It was the first time that a baryon, the kind of matter we are made of, had been caught breaking CP symmetry."
+
+[[hadron]]
+name = "Glueball"
+family = "Exotic"
+symbol = "G"
+quarks = "none, only gluons"
+mass = "about 1.7 GeV (lattice QCD)"
+jp = "0⁺"
+width = "not known"
+decays = "ππ, KK̄ and ηη expected"
+discovered = "not settled yet"
+fact = "Gluons carry colour, so they can bind to each other with no quarks at all. The best candidate so far is a heavier one, the X(2370) seen by BESIII. How much of it is really glue is still argued about."
+secret = "There is a million dollars riding on it. In a world with gluons and no quarks, proving that even the lightest glueball must have a mass is the mass gap, half of one of the seven Millennium Prize problems."

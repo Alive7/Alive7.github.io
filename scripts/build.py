@@ -694,14 +694,19 @@ def hadron_portrait(h: dict) -> str:
 STRAY_SPOTS = [(251, 490), (759, 682), (258, 719), (252, 793), (755, 839), (228, 869), (185, 912)]
 
 
-def stray_hadron(h: dict | None, day: dt.date) -> str:
-    """Today's hadron again, somewhere in the background."""
+def stray_hadron(h: dict | None, day: dt.date, number: int, total: int) -> str:
+    """Today's hadron again, somewhere in the background. Clicking it opens a little window."""
     strip = hadron_strip(h, "-hiding") if h else None
     if not strip:
         return ""
     x, y = STRAY_SPOTS[day.toordinal() * 3 % len(STRAY_SPOTS)]
-    return (f'<a class="stray" href="zoo.html#{h["slug"]}" style="left:calc(50% + {2 * (x - 480) - 44}px);top:{2 * y - 44}px;{strip}">'
-            f'<span>You found today\'s hadron: {esc(h["name"])}</span></a>')
+    return f"""<button class="stray" type="button" popovertarget="found" aria-label="Something in the background" style="left:calc(50% + {2 * (x - 480) - 44}px);top:{2 * y - 44}px;{strip}"></button>
+<div class="found" id="found" popover role="dialog" aria-label="{esc(h["name"])}">
+  <p class="found-bar"><span>Secret {number} of {total}</span><button type="button" popovertarget="found" popovertargetaction="hide" aria-label="Close">×</button></p>{hadron_portrait(h)}
+  <p class="pdg-name">{esc(h["name"])}</p>
+  <p class="pdg-fact">{esc(h.get("secret") or h.get("fact", ""))}</p>
+  <p class="pdg-foot">Tomorrow's hadron will be hiding somewhere else. <a href="zoo.html#{h["slug"]}">See this one in the zoo</a></p>
+</div>"""
 
 
 def hadron_card(h: dict | None, total: int) -> str:
@@ -742,7 +747,7 @@ def build_zoo(hadrons: list[dict], today: dict | None) -> None:
 <p>A different one is picked each day, in an order that reshuffles every year.</p>
 <h3>Where the numbers come from</h3>
 <p>Masses, lifetimes, widths and branching fractions are rounded from the Particle Data Group's <a href="https://pdg.lbl.gov/">Review of Particle Physics</a>. Check there before quoting a digit.</p>"""
-    page("zoo.html", "", "Particle zoo", "Particle zoo", f"{len(hadrons)} hadrons, from the pion to the pentaquark",
+    page("zoo.html", "", "Particle zoo", "Particle zoo", f"{len(hadrons)} hadrons, from the pion to the glueball",
          "\n\n".join(sections) or '<p class="none">No hadrons yet.</p>', side)
 
 
@@ -937,7 +942,8 @@ def main() -> int:
         "whats-new": whats_new(changes),
         "latest-find": latest_find(curios),
         "hadron": hadron_card(today_hadron, len(hadrons)),
-        "stray-hadron": stray_hadron(today_hadron, dt.date.today()),
+        "stray-hadron": stray_hadron(today_hadron, dt.date.today(),
+                                     hadrons.index(today_hadron) + 1 if today_hadron else 0, len(hadrons)),
         "geiger": geiger_widget(),
         "scripts-note": scripts_note(),
         "scripts-fact": "GoatCounter, for the visitor counter" if SITE.get("goatcounter", "").strip() else "None in the pages",
