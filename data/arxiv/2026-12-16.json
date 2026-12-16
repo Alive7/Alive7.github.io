@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-16",
+ "scanned": 350,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.23363",
+   "link": "https://arxiv.org/abs/2612.23363",
+   "title": "The thermal pressure power spectrum in effective field theory: the 1-loop limit",
+   "authors": [
+    "Pietro Polenghi",
+    "David Alonso"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "cross": false,
+   "abstract": "The thermal pressure of the intergalactic and intracluster gas traces the large-scale structure (LSS), although the relation between gas pressure and matter density suffers from the same complications as galaxies, diffuse gas density, and other biased LSS tracers. Effective Field Theory (EFT) has become a powerful way to describe the statistics of biased tracers. In this paper we study the extent to which EFT may be used to describe the large-scale clustering statistics of thermal gas pressure, focusing on the bias expansion at one-loop order of the matter--pressure and pressure--pressure power spectra in Eulerian space. Using the FLAMINGO hydrodynamical simulations, we show that a minimal implementation of the model, with a constant stochastic term in the pressure auto-spectrum, can reproduce both power spectra self-consistently with per-cent-level precision up to wavenumbers $k<k_{\\rm max}\\simeq0.25\\,{\\rm Mpc}^{-1}$ at $z=0$, rising to $k_{\\rm max}\\simeq0.375\\,{\\rm Mpc}^{-1}$ at $z=3$. Including a higher-derivative stochastic term in the pressure auto-spectrum extends this range to $k_{\\rm max}\\simeq0.375\\,{\\rm Mpc}^{-1}$ and $0.40\\,{\\rm Mpc}^{-1}$, respectively. We find no evidence that a stochastic component is needed to describe the matter--pressure cross-spectrum on the same scales. Perhaps more interestingly, we find that a simpler EFT expansion without the tidal operator, depending only on the matter overdensity and its derivatives, describes pressure statistics with comparable precision and range, up to $k_{\\rm max}\\simeq0.325\\,{\\rm Mpc}^{-1}$ at $z=0$ and $0.475\\,{\\rm Mpc}^{-1}$ at $z=3$, with better numerical stability, and provide theoretical arguments that support this result. Finally, we study the dependence of the linear, quadratic, and higher-derivative pressure bias on feedback and cosmology.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.24112",
+   "link": "https://arxiv.org/abs/2612.24112",
+   "title": "The Warm Cosmological Collider: An Open Effective Field Theory Approach",
+   "authors": [
+    "Wenqi Yu",
+    "Ching Fong",
+    "Bowei Zhang",
+    "Thomas Colas"
+   ],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "Primordial non-Gaussianities can reveal how fluctuations were generated during inflation and which particles participated in their evolution. A thermal bath, as in warm inflation, supplies additional fluctuations and can enhance massive-particle signals suppressed in the vacuum. Imposing local thermal equilibrium on the environment, we derive fluctuation-dissipation relations beyond Gaussian order in the Open Effective Field Theory of Inflation and compute the scalar power spectrum and bispectra. Our main phenomenological result is the cosmological collider signal of a massive particle interacting continuously with the bath. Thermal fluctuations can substantially enhance the signal relative to vacuum predictions, while dissipation changes its oscillation frequency and suppresses correlations between widely separated scales. The signal thus carries information about both the massive particle and the properties of its environment. These results provide new targets for Cosmic Microwave Background searches for dissipative non-Gaussianities and tests of thermal environments during inflation.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.24985",
+   "link": "https://arxiv.org/abs/2612.24985",
+   "title": "Strong Coupling from Effective Field Theory and High-Energy Processes",
+   "authors": [
+    "Vicent Mateu"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "We review determinations of the strong coupling from $e^+e^-$ event-shape distributions measured at LEP and other colliders, using theoretical predictions based on Soft-Collinear Effective Theory that combine fixed-order results, resummation of large logarithms, and a field-theoretical treatment of hadronization corrections free from the leading renormalon ambiguity. After discussing the status of the fits carried out between 2010 and 2015, which yielded values of the coupling smaller than the world average and were later removed from the Particle Data Group compilation, we present two recent updated analyses. A thrust fit restricted to the dijet region, which includes a conservative assessment of three-jet power corrections and other sources of uncertainty, confirms the low value. A fit to the heavy jet mass distribution, made possible by the combined resummation of dijet and Sudakov-shoulder logarithms, gives consistent results. We conclude with a brief comparison to recent lattice QCD determinations from the static energy and an outlook on fits to reanalyzed LEP data.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.23329",
+   "link": "https://arxiv.org/abs/2612.23329",
+   "title": "Scaling models for the EMC effect and its isospin dependence",
+   "authors": [
+    "Abhyuday Sharda",
+    "John Arrington",
+    "Nadia Fomin",
+    "David Gaskell"
+   ],
+   "categories": [
+    "nucl-th",
+    "nucl-ex"
+   ],
+   "cross": false,
+   "abstract": "While the EMC effect has historically been parameterized as a function of nuclear mass or average nuclear density, modern calculations and new measurements of the A dependence in light nuclei suggest a more complicated connection to nuclear structure. The observation that the EMC effect scales with the contribution of short-range correlations in nuclei suggests that there may also be a flavor dependence to the EMC effect, which has generally been neglected. In this paper, we take a variety of simple hypotheses for the origin of the EMC effect and evaluate their impact in light nuclei using ab initio nuclear structure calculations. From this, we can predict both the A dependence of the EMC effect in light nuclei and the isospin dependence for each of these hypotheses. These provide an estimate of the range of potential flavor-dependent effects in nuclear pdfs, as well as predictions that can be tested using recent measurements of a range of light nuclei. We find that multiple models predict very similar results for the EMC effect in stable and even unstable light nuclei, making it difficult to separate these different physical pictures. However, while the overall EMC effect of these models is very similar, they make very different predictions for the flavor-asymmetry of the EMC effect, providing a way to distinguish between different underlying mechanisms, and the possibility of explaining the underlying cause of the correlation between the EMC effect and SRCs.",
+   "followed": [],
+   "hits": [
+    "nuclear structure",
+    "ab initio"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.24396",
+   "link": "https://arxiv.org/abs/2612.24396",
+   "title": "Coherent multiband dynamics of an ultracold Fermi gas in a one-dimensional optical lattice",
+   "authors": [
+    "Haoyi Zhang",
+    "Hang Yu",
+    "Qinxuan Peng",
+    "Bolong Jiao",
+    "Jiaming Li",
+    "Le Luo"
+   ],
+   "categories": [
+    "cond-mat.quant-gas"
+   ],
+   "cross": false,
+   "abstract": "Higher Bloch bands provide access to orbital degrees of freedom and nonequilibrium phenomena beyond the lowest-band regime. We investigate higher-band preparation and coherent multiband dynamics of a degenerate $^{6}\\mathrm{Li}$ Fermi gas in a one-dimensional optical lattice using lattice-phase control. First, we implement a shortcut-to-adiabaticity (STA) protocol to transfer population from the ground band ($s$-band) to the first excited band ($p$-band), with a phase shift applied during the loading sequence. The loading dynamics are quantitatively described by a mixed-state model that accounts for the initial band composition and occupied quasimomentum distribution. Second, we use a phase-reset protocol to probe coherent multiband dynamics. The band-mapped quasimomentum distribution develops a characteristic V-shaped branching pattern, while the population fractions of the lowest five bands oscillate as the hold time varies. These oscillations are consistent with the mixed-state model, in which interband relative phases accumulated during the hold contribute to the observed band-population oscillations after phase reset.",
+   "followed": [],
+   "hits": [
+    "Fermi gas"
+   ],
+   "score": 6.0
+  }
+ ]
+}
