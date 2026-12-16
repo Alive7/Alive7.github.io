@@ -2,14 +2,14 @@
 # nightly run will use the new settings. No code changes needed.
 
 # arXiv listings to read. Full list: https://arxiv.org/category_taxonomy
-categories = ["nucl-th", "quant-ph", "nucl-ex", "astro-ph.HE", "astro-ph.SR"]
+categories = ["nucl-th", "quant-ph", "nucl-ex", "astro-ph.HE", "astro-ph.CO", "cond-mat.quant-gas", "cond-mat.stat-mech", "hep-lat", "hep-ph", "hep-th", "physics.atom-ph", "physics.chem-ph"]
 
 # Also read papers cross-listed into these categories from elsewhere.
 include_cross_lists = true
 
 # A paper needs at least this interest score to be picked
 # (people you follow are always picked).
-min_score = 3
+min_score = 6
 
 # At most this many interest matches per day, best first.
 max_matches = 12
@@ -21,6 +21,17 @@ homepage_picks = 3
 # work; matching is by surname plus first initial, ignoring accents.
 big_names = [
   "Silas Beane",
+  "Richard Furnstahl",
+  "Hans-Werner Hammer",
+  "Shina Tan",
+  "Dmitry Petrov",
+  "Joseph Carlson",
+  "Gianluca Bertaina",
+  "Norbert Kaiser",
+  "Ubirajara van Kolck",
+  "David Kaplan",
+  "Martin Savage",
+  "Nicholas Bauman",
 ]
 
 # Phrase = weight. A phrase found in the title counts double. Matching
@@ -29,9 +40,9 @@ big_names = [
 [keywords]
 # nuclear structure
 "nuclear structure" = 3
-"shell model" = 3
+"shell model" = 2
 "shell evolution" = 2
-"magic number" = 3
+"magic number" = 2
 "ab initio" = 3
 "effective field theory" = 4
 "coupled cluster" = 4
@@ -43,8 +54,11 @@ big_names = [
 "BCS-BEC crossover" = 3
 "dimensional compactification" = 4
 "reduced dimensionality" = 3
+"downfolding" = 2
+"effective Hamiltonian" = 2
+"Quantum flow" = 2
 # nuclear astrophysics
-"r-process" = 3
-"nucleosynthesis" = 3
-"neutron star" = 2
-"equation of state" = 2
+"r-process" = 2
+"nucleosynthesis" = 2
+"neutron star" = 1
+"equation of state" = 1

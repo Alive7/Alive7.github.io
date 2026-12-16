@@ -1,42 +1,38 @@
-# Personal homepage
+# Website
 
-A 'hand-written' HTML/CSS homepage: a home page, an About page, a daily page of
-new arXiv papers, a project log, a shelf of LaTeX writings, and a links page,
-plus a changelog, site map, 404 page and an "about this site" page. A small Python script puts the pages together, and GitHub Actions
-publishes the site to GitHub Pages and refreshes the arXiv page every weekday
-night.
+A html/css website containing several pages which showcase my research and personal interests as well as other cool things from around the internet. 
+Each day, some arXiv papers relevent to me are collected and displayed on my homepage and archived. This is accimplished using Githib Actions.
+The html is compiled from plain text via a Python script.
 
 ## Where things live
 
 ```
 content/
-  index.html          the home page: a short welcome plus what's new (hand-written HTML)
-  about.html          bio, research, papers and talks, contact (hand-written HTML)
-  links.html          the Cool websites page (hand-written HTML)
+  index.html          the home page
+  about.html          bio, research, papers and talks, contact
+  links.html          the Cool websites page
   site.html           "About this site": how it's made, credits, link button
   404.html            shown for any address that doesn't exist
   changelog.txt       one line per change to the site; the newest 3 show on Home
   collection.toml     quiz results, stamps, blinkies, buttons; the newest shows on Home
   hadrons.toml        the hadron of the day and the particle zoo page
-  projects.toml       your projects: name, kind, status, start date, summary
+  projects.toml       projects: name, kind, status, start date, summary
   posts/*.md          project updates and standalone notes, one Markdown file each
-  writings.toml       your PDFs: title, kind, date, topics, abstract
+  writings.toml       PDFs: title, kind, date, topics, abstract
 static/
   style.css           all the styling; colours are set once at the top
   favicon.png/.ico    the browser-tab icon
-  img/                banner, 88x31 button, link-preview picture, pictures for posts
+  img/                banner, background, hadron portraits, 88x31 button, link-preview
+                      picture, pictures for posts
   writings/           the PDFs themselves, plus any .tex sources
 templates/base.html   the banner, menus and footer shared by every page
 config.toml           arXiv: categories, people to follow, keywords and weights
-site.toml             your name, the site's address, a one-line description, footer note
+site.toml             name, the site's address, a one-line description, footer note
 data/arxiv/           one saved file per arXiv day (written by the nightly job)
 scripts/
   build.py            builds the whole site into _site/
   update.py           reads arXiv and saves the day's picks to data/arxiv/
   make_banner.py      redraws the banner, button, favicon and preview (needs numpy)
-sample/               invented arXiv feeds for trying update.py offline
-private/              yours only: git ignores it, so it is never pushed or public
-                      (holds the other banner designs and their drawing code)
 ```
 
 The main menu is defined once, in `NAV` near the top of `scripts/build.py`.
@@ -72,7 +68,8 @@ them. To keep your own copy instead, save it in `static/img/collection/` and
 use `image = "img/collection/name.gif"`.
 
 **Add a hadron.** Add a `[[hadron]]` block to `content/hadrons.toml`. It joins
-the particle zoo page and the daily rotation, which reshuffles every year.
+the particle zoo page and the daily rotation, which reshuffles every year. Its
+portrait on Home is optional: `static/img/hadrons/<name>.png`, 44 pixels high.
 
 **Switch on the Geiger counter.** Sign up for a free account at
 goatcounter.com, turn on "Allow adding visitor counts on your website" in its
@@ -116,13 +113,6 @@ python scripts/build.py
 
 Then open `_site/index.html` in a browser. To try the arXiv script without
 going online: `python scripts/update.py --feed-file sample/2026-12-02.xml --force`.
-
-## Before going live
-
-Delete the sample content: `data/arxiv/*.json`, `content/posts/*.md`, the PDFs
-in `static/writings/`, the pictures in `static/img/projects/`, and the entries
-in `content/projects.toml` and `content/writings.toml`. Change `BUTTON_TEXT`
-in `scripts/make_banner.py` to your name and run it to redraw the button.
 
 ## Notes
 

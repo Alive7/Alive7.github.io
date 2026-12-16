@@ -675,10 +675,39 @@ def hadron_rows(h: dict) -> str:
     return "\n".join(f"    <dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
 
 
+def hadron_strip(h: dict, ending: str = "") -> str | None:
+    """CSS for a hadron's pixel portrait: 44px frames side by side, shown at twice the size."""
+    path = STATIC / "img" / "hadrons" / f"{h['slug']}{ending}.png"
+    if not path.exists():
+        return None
+    size = path.read_bytes()[16:24]  # width and height, from the PNG header
+    frames = int.from_bytes(size[:4], "big") // int.from_bytes(size[4:], "big")
+    return f"--n:{frames};background-image:url(img/hadrons/{path.name})"
+
+
+def hadron_portrait(h: dict) -> str:
+    strip = hadron_strip(h)
+    return f'\n  <div class="window"><div class="portrait" style="{strip}"></div></div>' if strip else ""
+
+
+# Small mesons in static/img/plasma.png with room around them, in its own pixels.
+STRAY_SPOTS = [(251, 490), (759, 682), (258, 719), (252, 793), (755, 839), (228, 869), (185, 912)]
+
+
+def stray_hadron(h: dict | None, day: dt.date) -> str:
+    """Today's hadron again, somewhere in the background."""
+    strip = hadron_strip(h, "-hiding") if h else None
+    if not strip:
+        return ""
+    x, y = STRAY_SPOTS[day.toordinal() * 3 % len(STRAY_SPOTS)]
+    return (f'<a class="stray" href="zoo.html#{h["slug"]}" style="left:calc(50% + {2 * (x - 480) - 44}px);top:{2 * y - 44}px;{strip}">'
+            f'<span>You found today\'s hadron: {esc(h["name"])}</span></a>')
+
+
 def hadron_card(h: dict | None, total: int) -> str:
     if not h:
         return ""
-    return f"""<div class="pdg">
+    return f"""<div class="pdg">{hadron_portrait(h)}
   <p class="pdg-sym">{phys(h['symbol'])}</p>
   <p class="pdg-name">{esc(h['name'])}</p>
   <dl>
@@ -908,6 +937,7 @@ def main() -> int:
         "whats-new": whats_new(changes),
         "latest-find": latest_find(curios),
         "hadron": hadron_card(today_hadron, len(hadrons)),
+        "stray-hadron": stray_hadron(today_hadron, dt.date.today()),
         "geiger": geiger_widget(),
         "scripts-note": scripts_note(),
         "scripts-fact": "GoatCounter, for the visitor counter" if SITE.get("goatcounter", "").strip() else "None in the pages",

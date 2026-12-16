@@ -1,7 +1,7 @@
 /* VOICE  a quiet, hand-written physics homepage from about 2001, kept tidy
    IDEA   the page a grad student keeps on the department server: fixed-width sheet, bevelled buttons, yellow notes
    PICTURE one 2-colour dithered banner of a black hole, shown pixel for pixel
-   COLOUR white sheet on a grey desk, classic blue/purple links, Win2000 button grey, sticky-note yellow, arXiv red for flags
+   COLOUR white sheet over a navy pixel-art plasma, classic blue/purple links, Win2000 button grey, sticky-note yellow, arXiv red for flags
    TYPE   Georgia for reading, Verdana for chrome, Courier New for arXiv ids: all web-safe, nothing to download
    LAYOUT 800px sheet; banner, button bar, narrow sidebar beside the main column; on phones the sheet goes edge to edge and the sidebar drops below */
 
@@ -33,15 +33,23 @@
 
 * { box-sizing: border-box; min-width: 0; }
 /* always reserve room for the scrollbar, so short and long pages are the same width */
-html { background: var(--desk); scrollbar-gutter: stable; }
+html { scrollbar-gutter: stable; }
+
+/* the background: a quark-gluon plasma cooling into hadrons as you scroll. Both pictures are
+   shown at twice their size. The second repeats below the first for as long as the page goes on. */
+html {
+  background:
+    url("img/plasma.png") center top / 1920px 2320px repeat-x,
+    url("img/plasma-below.png") center 2320px / 1920px 1280px repeat,
+    #0e1844;
+  image-rendering: pixelated;
+}
 body {
   margin: 0;
   padding: 24px 16px 40px;
   color: var(--ink);
   font: 17px/1.6 var(--serif);
-  background-color: var(--desk);
-  background-image: radial-gradient(var(--desk-dot) 1px, transparent 1.2px);
-  background-size: 4px 4px;
+  image-rendering: auto;
   overflow-x: clip;
 }
 img { max-width: 100%; }
@@ -343,6 +351,49 @@ dl.log dd { margin: 0; }
 .pdg dd, .zoo-card dd { margin: 0; }
 .pdg-fact { font: 15px/1.45 var(--serif); margin: 0 0 6px; }
 .pdg-foot { color: var(--soft); margin: 0; }
+
+/* its portrait: a strip of 88px frames. Mixtures have more than one, and flip between them */
+.portrait, .stray {
+  width: 88px;
+  height: 88px;
+  background: 0 0 / auto 88px;
+  image-rendering: pixelated;
+  animation: flip calc(var(--n) * 1.3s) steps(var(--n)) infinite;
+}
+@keyframes flip { to { background-position: calc(var(--n) * -88px) 0; } }
+.window {
+  height: 88px;
+  margin: 0 0 8px;
+  overflow: hidden;
+  background: #0e1844;
+  border: 2px solid;
+  border-color: var(--lo) var(--lo-soft) var(--lo-soft) var(--lo);
+}
+.window .portrait { margin: -2px auto; }
+
+/* things in the background that can be clicked */
+.stray, .topq { position: absolute; border-radius: 50%; }
+.topq { left: calc(50% + 470px); top: 138px; width: 40px; height: 40px; }
+.stray:hover, .stray:focus-visible, .topq:hover, .topq:focus-visible { outline: 0; box-shadow: 0 0 0 2px #fff, 0 0 16px 6px #93b2ff; }
+.stray span {
+  visibility: hidden;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 150px;
+  padding: 3px 8px;
+  font: 13px/1.4 var(--ui);
+  text-align: center;
+  color: var(--ink);
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+}
+.stray:hover span, .stray:focus-visible span { visibility: visible; }
+@media (max-width: 1060px) { .stray, .topq { display: none; } }
+@media (prefers-reduced-motion: reduce) { .portrait, .stray { animation: none; } }
+@media print { .stray, .topq { display: none; } }
 .zoo { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
 .zoo-card:target { outline: 2px dotted var(--hover); outline-offset: 2px; }
 .today { font: bold 13px/1 var(--ui); color: var(--sheet); background: var(--flag); padding: 2px 6px; vertical-align: middle; }
@@ -390,7 +441,8 @@ pre.scheme { font: 14px/1.5 var(--mono); background: none; border: 0; padding: 0
 .footnav { flex-basis: 100%; padding-bottom: 6px; border-bottom: 1px dotted var(--rule); margin-bottom: 2px; }
 
 @media (max-width: 640px) {
-  body { padding: 0; background-image: none; }
+  html { background: var(--desk); }   /* the sheet fills the screen, so skip the pictures */
+  body { padding: 0; }
   .sheet { border: 0; box-shadow: none; }
   .banner { height: 120px; padding: 24px 16px 0; background-position: 78% top; }
   .banner h1 { font-size: 32px; }
