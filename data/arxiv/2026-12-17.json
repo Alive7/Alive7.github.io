@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-17",
+ "scanned": 350,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.25549",
+   "link": "https://arxiv.org/abs/2612.25549",
+   "title": "Clock-Phase Effective Field Theory for Rolling and Rotating Complex Scalars",
+   "authors": [
+    "Yang Bai",
+    "Joshua Berger",
+    "Zibo Shen"
+   ],
+   "categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "Complex scalar fields play an important role in cosmological models of the early universe. A homogeneous complex scalar can roll in the radial direction and rotate in phase. We systematically construct a general clock--phase effective field theory (EFT) for fluctuations about such a background, using the radial amplitude as a local clock. In flat spacetime, the background breaks time translations and internal $U(1)$ symmetry independently while preserving spatial translations and rotations. Using the coset construction and inverse Higgs constraints, we derive the leading interactions of the clock and phase fields for any general $U(1)$-invariant potential. We match the Wilson coefficients to explicit microscopic models and identify the limits that reproduce the superfluid EFT and the EFT of single-field inflation. For a canonical complex scalar, the matched theory has one gapless branch and one gapped branch at leading order in a local adiabatic expansion. For a background that spontaneously breaks classical conformal symmetry, the general EFT retains a dilaton field after imposing the inverse Higgs constraints. This dilaton field is redundant for microscopic models with a single complex scalar, but can describe a third independent fluctuation when an additional real scalar supplies a separate order parameter. Finally, we couple the EFT to gravity and recover hyperinflation as an example of multifield inflation. We show that varying an independent cubic coupling changes the shape of the curvature bispectrum at fixed tree-level power spectrum.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.26843",
+   "link": "https://arxiv.org/abs/2612.26843",
+   "title": "Low-energy effective field theory below the electroweak scale: one-loop threshold corrections",
+   "authors": [
+    "David Radic",
+    "Peter Stoffer"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-ex"
+   ],
+   "cross": false,
+   "abstract": "We compute the one-loop threshold corrections in the low-energy effective field theory below the electroweak scale, up to dimension six in the power counting. These corrections arise when a heavy fermion is integrated out at its mass scale, i.e., they describe the matching of the theories with and without the $b$ quark, $c$ quark, or $\\tau$ lepton, respectively. We perform the computation in the algebraically consistent 't Hooft-Veltman scheme, as well as in naive dimensional regularization with an anticommuting $\\gamma_5$ for those contributions that are free of ill-defined $\\gamma_5$-odd traces. Our results provide a necessary ingredient for a complete effective-field-theory framework at next-to-leading-logarithmic accuracy.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.26264",
+   "link": "https://arxiv.org/abs/2612.26264",
+   "title": "Probing chiral interactions in deformed nuclei with coupled-cluster theory",
+   "authors": [
+    "Mualla Aytekin",
+    "Benjamin Bally",
+    "Alexander Tichai"
+   ],
+   "categories": [
+    "nucl-th",
+    "cond-mat.str-el",
+    "nucl-ex"
+   ],
+   "cross": false,
+   "abstract": "Ab initio calculations of atomic nuclei are continuously expanding towards new and increasingly exotic regions of the nuclear chart. In particular, the quest to describe nuclei approaching the neutron dripline has motivated the development of new families of nuclear interactions derived from chiral effective field theory. In this work, we employ state-of-the-art deformed coupled-cluster calculations to investigate the performance of several chiral interactions along the neon isotopic chain, extending towards the neutron dripline. The pronounced quadrupole collectivity in this region, particularly the transition into the island of inversion, provides a stringent and complementary benchmark for nuclear interactions. Our results highlight the importance of collective many-body correlations in assessing the predictive capabilities of chiral interactions and establish deformed nuclei as a valuable testing ground for ab initio nuclear theory.",
+   "followed": [],
+   "hits": [
+    "ab initio",
+    "effective field theory"
+   ],
+   "score": 7.0
+  }
+ ]
+}
