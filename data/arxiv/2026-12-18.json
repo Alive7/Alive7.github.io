@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-18",
+ "scanned": 374,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [
+  {
+   "id": "2612.28328",
+   "link": "https://arxiv.org/abs/2612.28328",
+   "title": "Universal indirect few-exciton bound states",
+   "authors": [
+    "Julian F\\\"uhrer",
+    "Hans-Werner Hammer",
+    "Dam Thanh Son"
+   ],
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.quant-gas",
+    "nucl-th"
+   ],
+   "cross": true,
+   "abstract": "Indirect biexcitons in two-dimensional electron-hole bilayers are known to unbind above a critical interlayer separation d_c. We point out that just below d_c the biexciton is a universal exponentially shallow two-dimensional halo state. This implies the existence of polyexciton states with universal properties. Solving the generalized Skorniakov-Ter-Martirosian equation for excitons carrying electron and hole spin indices, with resonant singlet-singlet pair interactions, we show that the leading-order theory has exactly one triexciton bound state. Its binding energy is B_3=1.2256847162(1) B_2, where B_N denotes the total binding relative to N free excitons. In this scenario, this leading-order state exists near threshold for any fixed positive electron-hole mass ratio, and its dissociation threshold coincides with d_c. A renormalization-group-improved mean-field argument predicts self-bound polyexcitons for 1 << N << N_crit, with B_{N+1}/B_N -> 1.711 and characteristic radii satisfying R_{N+1}/R_N -> 0.765. The upper particle-number scale N_crit grows inversely with d_c-d. We compare the universal scaling with explicit correlated-Gaussian results for N=3-8. The energy sequence approaches the scaling limit and shows a pronounced even-odd pattern; its numerical and contact-limit uncertainties are assessed separately.",
+   "followed": [
+    "Hans-Werner Hammer"
+   ],
+   "hits": [],
+   "score": 0.0
+  }
+ ],
+ "matched": [
+  {
+   "id": "2612.27988",
+   "link": "https://arxiv.org/abs/2612.27988",
+   "title": "One-Loop Renormalization of Lepton-Number-Violating Higgs Effective Field Theory with Custodial Symmetry Breaking",
+   "authors": [
+    "Huayang Song"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "We calculate the one-loop divergences of Higgs effective field theory (HEFT) with lepton-number violation (LNV) and custodial symmetry breaking at leading order (LO) using the background-field method and the super-heat-kernel expansion. We derive the functional renormalization-group equations (RGEs) for the LO Lagrangian and the beta functions of the next-to-leading-order operators with LO insertions through $\\mathcal O(p^4)$ in both the lepton-number-conserving and LNV sectors. We find that Majorana interactions break custodial symmetry in the scalar metric under RG evolution even for vanishing hypercharge coupling and can generate four-lepton interactions with $|\\Delta L|=4$. In the Standard Model effective field theory (SMEFT) limit, we recover the Weinberg and double-Weinberg running and selected dimension-seven contributions. Furthermore, we obtain the one-loop self-mixing of nonderivative Majorana operators with Standard Model couplings at odd canonical dimensions $d\\geq9$. We also derive the dimension-ten $|\\Delta L|=4$ sources from nonderivative Majorana interactions for a flat scalar metric and the direct contributions from scalar-metric deformations.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.27345",
+   "link": "https://arxiv.org/abs/2612.27345",
+   "title": "Missing Five-Point Conditions in Higgs-Portal Dark Matter from Tree-Level Unitarity",
+   "authors": [
+    "Jaehoon Jeong",
+    "Pyungwon Ko",
+    "Yu-Hui Zheng"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "We present a compact test of tree unitarity and determine the associated cutoff scales. Using Higgs-portal (HP) scalar and vector dark matter (SDM and VDM) models as benchmarks, we start from general mass-basis interactions of dimension $\\leq 4$ without assuming their usual portal operators. In SDM, the missing relation between independent portal couplings first emerges at five points from tree unitarity. Its violation gives a finite cutoff, whereas the infinite-cutoff limit uniquely recovers the usual HP SDM model. In VDM, four-point tree unitarity requires additional degrees of freedom. With one additional scalar as the minimal possibility, four-point conditions establish two orthogonal radial structures but do not constrain their mixed potential couplings. At five points, we determine the missing conditions and finite cutoff scales for their violations. In the infinite-cutoff limit, the additional scalar sector reproduces the dark-Higgs realization, whose low-energy description can avoid the small-vector-mass singularities of the usual HP VDM model.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.28666",
+   "link": "https://arxiv.org/abs/2612.28666",
+   "title": "Fractional Fermi Seas in the One-Dimensional Yang--Gaudin Fermi Gas via Interaction Cycles",
+   "authors": [
+    "Xiangguo Yin",
+    "Dawei Niu",
+    "Jing Zhang",
+    "Lingli Ye",
+    "Yunbo Zhang"
+   ],
+   "categories": [
+    "cond-mat.quant-gas"
+   ],
+   "cross": false,
+   "abstract": "We study adiabatic interaction cycles in a one-dimensional two-component Yang--Gaudin Fermi gas. Using discrete and thermodynamic Bethe ansatz methods, we show that cyclic driving produces highly excited eigenstates with regular hole-block structures in the discrete charge quantum numbers, while spin quantum numbers remain consecutively occupied and hole-free. In the thermodynamic limit, this discrete pattern yields a two-plateau charge occupation: an inner fractional plateau scaling inversely with the cycle index and a fully occupied outer region, forming a fractional Fermi sea for spinful fermions. The zero-coupling momentum distribution exhibits sharp fractional plateaus that contrast with thermally broadened equilibrium distributions. This work identifies the Yang--Gaudin gas as a platform for fractional Fermi seas and provides experimentally observable signatures for cold-atom detection.",
+   "followed": [],
+   "hits": [
+    "Fermi gas"
+   ],
+   "score": 6.0
+  }
+ ]
+}
