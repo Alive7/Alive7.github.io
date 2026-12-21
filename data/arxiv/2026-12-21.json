@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-21",
+ "scanned": 318,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.30425",
+   "link": "https://arxiv.org/abs/2612.30425",
+   "title": "Two-fluid hydrodynamics with fermionic quasiparticles in a superfluid Fermi gas",
+   "authors": [
+    "Pierre-Louis Taillat",
+    "Hadrien Kurkjian"
+   ],
+   "categories": [
+    "cond-mat.quant-gas",
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "We derive the transport coefficients of two-fluid hydrodynamics in a superfluid Fermi gas including second-order effects in the scattering length $a$. We first dress the fermionic atoms into Landau quasiparticles, which renormalizes their mass and interactions. In the superfluid phase, the Landau quasiparticles turn into Bogoliubov quasiparticles (bogolons) which form the dominant contribution to the normal fluid in the Bardeen-Cooper-Schrieffer (BCS) regime. In the hydrodynamic limit, the superfluid in local equilibrium is entirely described by its phase $\\theta$ and the relaxation arises through collisions among bogolons. The non-conservation of the bogolon number gives rise to a phase viscosity $\\zeta_{\\rm s}$ (or $\\zeta_3$), which relaxes the gradients of the superfluid counterflow. Treating the collision integral without a relaxation-time approximation, we derive systematic expressions for $\\zeta_{\\rm s}$ (along with the shear viscosity $\\eta$ and thermal conductivity $\\kappa$, already present in the normal phase) as functions of temperature. Near $T_{\\rm c}$, $\\zeta_{\\rm s}$ diverges as $1/\\sqrt{T_{\\rm c}-T}$ revealing the progressive restoration of the quasiparticle-number conservation, while $\\eta$ and $\\kappa$ exhibit cusps. These behaviors are observable in the attenuation of second sound, and can serve as a points of comparison for measurements performed at unitarity.",
+   "followed": [],
+   "hits": [
+    "Fermi gas",
+    "Unitarity"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": "2612.30498",
+   "link": "https://arxiv.org/abs/2612.30498",
+   "title": "Origin-invariance in cavity Born-Oppenheimer coupled cluster theory with connections to perturbation theories and random phase approximations",
+   "authors": [
+    "Eric W. Fischer",
+    "Johannes T\\\"olle"
+   ],
+   "categories": [
+    "physics.chem-ph"
+   ],
+   "cross": false,
+   "abstract": "We analyse origin-invariance in cavity Born-Oppenheimer coupled cluster (CBO-CC) theory and illustrate how CBO extensions of truncated methods like Moller-Plesset (MP) perturbation theory and different flavours of the random phase approximation (RPA) break this property. To this end, we concentrate on the spin-restricted CBO-CC approach with doubles excitations (CBO-RCCD) and identify all origin-dependent contributions in doubles amplitude equations. We then show that origin-dependent terms cancel exactly for the full CBO-RCCD approach rendering the model origin-invariant. A connection between CBO-RMP2/-RMP3 and origin-invariant linearized CBO-RCCD (CBO-LinRCCD) indicates that origin-dependence in CBO-RMPn models can be interpreted as truncation artefact, which becomes weaker at higher orders of perturbation theory and vanishes entirely in the infinite-order CBO-LinRCCD limit. In a second step, we identify the ring CBO-RCCD channel related to a particle-hole CBO-RPA besides a crossed-ring CBO-RCCD approximation to conserve origin-invariance. In contrast, both direct ring and ladder approximations of CBO-RCCD connected to direct particle-hole and particle-particle CBO-RPA approaches break origin-invariance equivalently. A potential relevance of our analysis for a recently proposed extension of direct particle-hole RPA to a direct ring formulation of quantum electrodynamics CC doubles theory (QED-drCCD/QED-dRPA) is discussed. We numerically illustrate our formal analysis for selected molecular dimer systems.",
+   "followed": [],
+   "hits": [
+    "coupled cluster"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.30725",
+   "link": "https://arxiv.org/abs/2612.30725",
+   "title": "Galaxy multiplet alignments in the effective field theory of large-scale structure",
+   "authors": [
+    "Casper Vedder",
+    "Nora Elisa Chisari",
+    "Henk Hoekstra"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "cross": false,
+   "abstract": "Multiplets are small sets of neighbouring galaxies that, unlike galaxy groups and clusters, need not be gravitationally bound. Their shapes have recently been proposed as tracers of intrinsic alignments, offering a higher signal-to-noise ratio than galaxy shapes. In this work, we demonstrate that their alignment statistics can be described within the effective field theory framework. We identify multiplets in the largest FLAMINGO hydrodynamical simulation and measure their two- and three-point alignment correlation functions with the matter field. By modelling the three-point signal using the third-order aperture-mass statistic, we recover the linear alignment amplitude $b_K$ inferred from linear-regime two-point statistics, finding percent-level agreement across several redshifts, galaxy samples, and multiplet-finding algorithms. We compare the quadratic bias parameters with predictions from the linear Lagrangian bias ansatz and find generally poorer agreement than for alignments using galaxy shapes, primarily driven by smaller multiplets. Accounting for their different mean ellipticities, FLAMINGO multiplets align several times more strongly than observed galaxy samples at similar number density, with amplitudes comparable to those of DESI DR2 multiplets. Our results show that multiplets can be consistently modelled as a spin-2 tracer of large-scale structure, supporting their use in cosmological analyses of spectroscopic surveys.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.31357",
+   "link": "https://arxiv.org/abs/2612.31357",
+   "title": "Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action",
+   "authors": [
+    "Heejoo Kim",
+    "Seung J. Lee"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "For a global axion string of unit winding, the classical action of a complex scalar field is written as the sum of a worldsheet action and a bulk action for the Kalb--Ramond field. The solutions inside and outside a tube surrounding the string are matched at its surface. The radius $r_\\star$ of the tube plays the role of a factorisation scale. We give a local prescription for subtracting the singular part of the string's own field, which defines the regular field acting on the string. Matching the dipole harmonic, which contains the translational zero modes of the straight string, requires treating the string position as a collective coordinate. To first order in the extrinsic curvature and in gradients of the regular axion field, we obtain the Nambu--Goto--Kalb--Ramond equation of motion. With the logarithm in the singular part of the axion field written as $\\ln(r/r_\\star)$, the tension entering this equation equals the energy per unit length of a straight string inside a cylinder of radius $r_\\star/e$ up to power corrections. Its dependence on $r_\\star$ cancels against that of the force exerted by the regular field. Once the prescription for the force is specified, the constant accompanying the logarithm in the tension can no longer be adjusted independently. We derive the worldsheet action through second order and show that no independent rigidity term remains in four space-time dimensions. For an unexcited core, the leading finite-width corrections are described by two operators proportional to the squares of the normal and tangential derivatives of the regular axion field, respectively. Integrating out the bulk axion field in the presence of several strings would yield their mutual interactions and provide a starting point for studying the evolution of string networks, which we leave to future work.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.30318",
+   "link": "https://arxiv.org/abs/2612.30318",
+   "title": "Revisiting Recoil Effects in Low-Energy Kaon-Deuteron Scattering",
+   "authors": [
+    "Tian-Rong Cheng",
+    "Zhan-Wei Liu",
+    "Anthony W. Thomas"
+   ],
+   "categories": [
+    "hep-ph",
+    "nucl-ex",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "We solve the three-body Faddeev equations for $K^-d$ scattering with the non-separable $\\bar KN$ amplitudes of Hamiltonian effective field theory and a rank-one $NN$ interaction built on the $S$-wave CD-Bonn deuteron, satisfying elastic unitarity. The full solution gives $a_{K^-d}=-1.66+1.42i$ fm corresponding to $\\epsilon_{1s}=-874$ eV and $\\Gamma_{1s}=997$ eV for kaonic deuterium, consistent with the experimental measurements. The nucleon recoil lowers the $\\bar K N$ energy toward the $\\Lambda(1405)$, thus enhancing the absorption, while nucleon rescattering compensates this enhancement. The fixed-center approximation can be obtained by turning off both the nucleon recoil and rescattering effects, with a result that deviates only a little from the full solution but violates elastic unitarity.",
+   "followed": [],
+   "hits": [
+    "effective field theory",
+    "Unitarity"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.31312",
+   "link": "https://arxiv.org/abs/2612.31312",
+   "title": "The three-body contact of the unitary Fermi gas",
+   "authors": [
+    "Carl Heintze",
+    "Maciej Ga{\\l}ka",
+    "Kazuki Oi",
+    "D. Blume",
+    "Pascal Naidon",
+    "Shimpei Endo",
+    "Selim Jochim",
+    "F\\'elix Werner",
+    "Philipp Lunt"
+   ],
+   "categories": [
+    "cond-mat.quant-gas",
+    "cond-mat.str-el"
+   ],
+   "cross": false,
+   "abstract": "The unitary Fermi gas is a paradigmatic strongly correlated quantum many-body system which exhibits universal phenomena that emerge across vastly different scales ranging from superconductors to neutron stars. Here, we determine the three-body contact density $\\mathcal{C}_3$ of the unitary Fermi gas, quantifying universal short-range three-body correlations. By measuring the lifetime of a three-particle quantum state we calibrate the non-universal inelastic scattering process, which enables us to extract $\\mathcal{C}_3$ from three-body recombination rates in the bulk atomic gas. In the low temperature limit, our data confirm the predicted scaling $\\mathcal{C}_3 = \\xi_3 \\, n^{(2s+5)/3}$ as a function of atomic density $n$, with an anomalous exponent $s=1.77(7)$ in agreement with theory. The magnitude $\\xi_3 =1.5(2)$ reveals an order-of-magnitude suppression compared to the non-degenerate regime, posing a theoretical puzzle.",
+   "followed": [],
+   "hits": [
+    "Fermi gas",
+    "neutron star"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.30392",
+   "link": "https://arxiv.org/abs/2612.30392",
+   "title": "Pairing-fluctuation-induced Instability of Fulde-Ferrell Superfluids in Unitary Ultracold Fermi Gases in Three-Dimensional Optical Lattices",
+   "authors": [
+    "Lin Sun",
+    "Yuxuan Wu",
+    "Chuping Li",
+    "Junru Wu",
+    "Pengyi Chen",
+    "Kaichao Zhang",
+    "Dingli Yuan",
+    "Qijin Chen"
+   ],
+   "categories": [
+    "cond-mat.quant-gas"
+   ],
+   "cross": false,
+   "abstract": "We systematically investigate the stability of one-plane-wave Fulde-Ferrell (FF) superfluid states in unitary ultracold Fermi gases confined to a three-dimensional optical lattice. Our theoretical framework first establishes the FF phase existence regions using a mean-field approach and subsequently evaluates the momentum-space of the Cooper pair dispersion through pairing fluctuation theories. By analyzing symmetry-breaking configurations along the coordinate axis, the face diagonal, and the body diagonal directions, we rigorously demonstrate that pairing fluctuations universally destabilize the single-wavevector assumption. For all nontrivial solutions across the entire existence domain, the Cooper pair dispersion fails to achieve a global energy minimum at the presumed ordering wavevector, indicating a fundamental violation of the generalized Thouless criterion. This universal instability persists across different pairing fluctuation theories including both the $G_0G$ and $GG$ schemes of the $T$-matrix approximation. The underlying periodic geometry imposes a severe energetic penalty on the arbitrary spatial symmetry breaking of the single-plane-wave assumption, forcing the system to structurally reorganize its pairing momentum to recover the discrete crystalline symmetries. Consequently, our analysis conclusively rules out the single-wavevector superfluid phase in optical lattices and definitively indicates a strong tendency for pairing fluctuations to drive the true stable phase toward complex multi-wavevector crystalline orders. These findings potentially explain the scarcity of experimental observations and provide direct guidance for future quantum simulations of exotic pairing mechanisms in ultracold atomic systems.",
+   "followed": [],
+   "hits": [
+    "Fermi gas"
+   ],
+   "score": 6.0
+  }
+ ]
+}
