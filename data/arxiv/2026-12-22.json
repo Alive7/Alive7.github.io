@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-22",
+ "scanned": 579,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.32179",
+   "link": "https://arxiv.org/abs/2612.32179",
+   "title": "Mathematical coupled cluster theory - Abstract formulation of coupled cluster methods in a bivariational setting",
+   "authors": [
+    "Snorre Bergan",
+    "H{\\aa}kon R. Fredheim",
+    "Simen Kvaal",
+    "Nadia S. Larsen",
+    "Sergey Neshveyev"
+   ],
+   "categories": [
+    "math.NA",
+    "cs.NA",
+    "math-ph",
+    "math.FA",
+    "math.MP",
+    "physics.chem-ph"
+   ],
+   "cross": true,
+   "abstract": "This work provides a comprehensive overview of the mathematical foundations of coupled cluster theory and establishes new results on nonlinear error estimation for bivariational eigenvalue approximation and on algebras of cluster operators in an abstract functional-analytic setting. We also develop a bivariational formulation of error estimation theorems for coupled cluster methods, complementing earlier results of Rohwedder--Schneider, Laestadius--Kvaal, Hassan--Maday--Wang, and Hassan--Maday.",
+   "followed": [],
+   "hits": [
+    "coupled cluster"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.33798",
+   "link": "https://arxiv.org/abs/2612.33798",
+   "title": "The $E1$ transition of $^{12}$C($\\alpha$,$\\gamma$)$^{16}$O in cluster effective field theory revisited",
+   "authors": [
+    "Shung-Ichi Ando"
+   ],
+   "categories": [
+    "nucl-th",
+    "nucl-ex"
+   ],
+   "cross": false,
+   "abstract": "The $E1$ transition of $^{12}$C($\\alpha$,$\\gamma$)$^{16}$O at low energies is reexamined in cluster effective field theory (EFT). While the $E1$ transition is highly suppressed between the initial and final isoscalar states, small isospin-breaking terms necessitate an additional subtraction scheme for the loop integrals in the EFT calculation. In this work, we take the isospin symmetry limit in the photon vertices, which renders the $E1$ transition amplitudes finite. To compensate for the omitted isospin-breaking terms, we introduce a shape factor for the $1_2^-$ resonant state of $^{16}$O into the coefficient of the contact photon vertex. Three parameters in the amplitudes are fitted to the experimental astrophysical $S$ factor data for the $E1$ transition of $^{12}$C($\\alpha$,$\\gamma$)$^{16}$O, and the $S_{E1}$ factor is extrapolated to the Gamow-peak energy, $E_G=0.3$~MeV. We obtain $S_{E1}(0.3~\\textrm{MeV})=89\\pm 8$~keV b, which is approximately 50\\% larger than the previous cluster EFT estimate and agrees with recent $R$-matrix analyses.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.34822",
+   "link": "https://arxiv.org/abs/2612.34822",
+   "title": "Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions",
+   "authors": [
+    "Ankit Mahajan",
+    "Benjamin X. Shi",
+    "Sandeep Sharma",
+    "David R. Reichman",
+    "Shiwei Zhang"
+   ],
+   "categories": [
+    "physics.chem-ph"
+   ],
+   "cross": false,
+   "abstract": "We present a set of techniques to improve the performance of auxiliary field quantum Monte Carlo (AFQMC) for large molecular systems using trial states derived from coupled cluster singles and doubles (CCSD). By compressing the doubles amplitudes, we reduce the computational cost scaling from $O(N^5)$ to $O(N^4)$ per sample, where $N$ is the system size. Sampling the local energy contributions further reduces the computational cost, particularly for larger basis sets. Together, compression and sampling yield speedups approaching an order of magnitude and substantially reduce memory requirements. We also mitigate size-extensivity errors by combining a configuration interaction singles and doubles guiding wave function with a recently proposed perturbative energy estimator, making the approach more suitable for large systems. We demonstrate the accuracy of this black-box approach on the W4-17 thermochemical benchmark set, obtaining a root mean square error of 0.48 kcal/mol in atomization energies. We also characterize the empirical computational scaling using polyene dimers. Finally, we calculate the energy difference between two $\\mathrm{C}_{60}$ isomers in a triple-$\\zeta$ basis, correlating 240 electrons in 1740 orbitals, to demonstrate the scalability of our approach.",
+   "followed": [],
+   "hits": [
+    "coupled cluster"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.31961",
+   "link": "https://arxiv.org/abs/2612.31961",
+   "title": "Schwinger--Keldysh Worldline EFT with Macroscopic State Variables",
+   "authors": [
+    "Masataka Ishikawa",
+    "Kanji Nishii",
+    "Toshifumi Noumi",
+    "Kaho Yoshimura"
+   ],
+   "categories": [
+    "hep-th",
+    "astro-ph.HE",
+    "cond-mat.stat-mech",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "We develop a Schwinger--Keldysh worldline effective field theory (EFT) that describes the motion of a compact object together with the evolution of its macroscopic internal state. In a minimal realization, we promote the induced einbein to a physical state variable by restricting worldline reparameterizations to rigid translations of an internal clock. For an object in local thermal equilibrium, this variable is proportional to the inverse temperature. EFT parameters such as the intrinsic mass and tidal couplings can evolve through their dependence on the einbein. We also show how to incorporate additional state variables, such as the chemical potential of a charged object. We apply this framework to the linear tidal response and Gaussian quadrupole fluctuations of a neutral, spinless, isotropic compact object. In local thermal equilibrium, dynamical KMS symmetry relates these fluctuations to the dissipative part of the tidal response and yields a worldline entropy balance. Together with microscopic unitarity, the resulting fluctuation--dissipation relations ensure nonnegative entropy production. We use this entropy balance, with the dissipative coefficients matched to low-frequency gravitational-wave absorption, to reproduce the leading-order tidal heating rate of a four-dimensional Schwarzschild black hole.",
+   "followed": [],
+   "hits": [
+    "effective field theory",
+    "Unitarity"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.32495",
+   "link": "https://arxiv.org/abs/2612.32495",
+   "title": "Nonlocal quantum field theory approach to a blackbody-radiation crossover in a magnetized pair-photon plasma",
+   "authors": [
+    "Selym Villalba-Ch\\'avez",
+    "Leah Folkerts",
+    "Reinhard Alkofer",
+    "Reinhold Egger",
+    "Carsten M\\\"uller"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "In magnetic fields exceeding the characteristic scale of quantum electrodynamics, cyclotron resonances substantially alter the properties of thermal radiation. A nonlocal effective field theory framework is developed for stable radiation modes in an intrinsically anisotropic magnetized medium, consistent with the fundamental principles of stability, causality, unitarity, and local commutativity. Together with photon transparency and monotonicity of the dispersion relation, we find that the latter flattens at large transverse momenta near but below the first pair-production threshold. The corresponding partition function of the magnetized photon system is established, providing a basis for investigating thermal radiation phenomena under equilibrium conditions at low temperatures. As a main phenomenological result, we show that the resulting modified Planck radiation law exhibits a resonance at the first pair production threshold which competes with the Wien peak, producing a crossover in the low-energy-$\\gamma$ region of the photons' thermal spectrum. Above the crossover temperature, thermal quanta pile up forming a macroscopic slow-light state of low dimensional motion that resembles a many-body photon condensate. This unconventional radiation phase may exist in the strongly magnetized pair-photon fireball of a magnetar flare, significantly contributing to its heat capacity and leaving imprints on the cooling evolution of the bursts.",
+   "followed": [],
+   "hits": [
+    "effective field theory",
+    "Unitarity"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.35245",
+   "link": "https://arxiv.org/abs/2612.35245",
+   "title": "Probing coannihilating scalar dark matter with semi-visible Higgs decays",
+   "authors": [
+    "Arnab Roy",
+    "German Valencia"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "We study semi-visible Higgs decays, $H\\to\\ell^+\\ell^-+\\rm E{\\!\\!\\!/}_T$, as a probe of a dark sector with two complex scalars in which the heavier state decays into the lighter, stable one and a pair of leptons. Working in an effective field theory with operators up to dimension six and a $\\mathbb{Z}_2$ symmetry, the decay rate is controlled by the off-diagonal Higgs portal coupling $C_{H12}$, while the operator mediating the transition between the two scalars, either a contact interaction with leptons or an effective photon coupling, determines the kinematics. Using $pp\\to ZH$ with $Z\\to jj$ and a boosted-decision-tree analysis, we find that the HL-LHC with $3~{\\rm ab}^{-1}$ can probe $C_{H12}\\simeq(1$-$2)\\times10^{-3}$ at the $3\\sigma$ level, beyond current limits on exotic Higgs decays. Interpreting the lighter scalar as thermal dark matter, coannihilation through the Higgs portal alone is accessible only in a narrow region near the Higgs resonance, where direct and indirect detection signals are suppressed. When the relic abundance is instead set by a muon contact interaction, the HL-LHC can test a much wider region, $m_{\\phi_1}\\simeq34$-55 GeV for $m_{\\phi_2}=45$-60 GeV, consistent with perturbative unitarity.",
+   "followed": [],
+   "hits": [
+    "effective field theory",
+    "Unitarity"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.32730",
+   "link": "https://arxiv.org/abs/2612.32730",
+   "title": "Numerical methods for the estimation of the critical temperature and chemical potential across the BCS-BEC crossover with Gaussian fluctuations",
+   "authors": [
+    "Juan C. Obeso-Jureidini",
+    "Santiago F. Caballero-Benitez"
+   ],
+   "categories": [
+    "cond-mat.quant-gas",
+    "cond-mat.supr-con",
+    "physics.atom-ph",
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "The numerical calculation of quantum many-body properties involves subtleties that are rarely discussed in the literature. Here, we present numerical methods for calculating the thermodynamic quantities of the BCS-BEC crossover at the critical temperature, including Gaussian fluctuations beyond the mean-field approximation. We discuss numerical techniques for solving self-consistently the gap and number equations that determine the chemical potential and critical temperature as a function of the scattering length. We compare Matsubara-frequency sums with frequency integrals obtained by analytic continuation of the vertex function into the complex-frequency plane, highlighting the advantages and challenges of each approach. Mainly, the use of discrete Matsubara sums reduces the number of operations. The numerical methods shown here can be adapted to other quantum many-body systems.",
+   "followed": [],
+   "hits": [
+    "BCS-BEC crossover"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.33639",
+   "link": "https://arxiv.org/abs/2612.33639",
+   "title": "Mapping the longitudinal structure of collective dynamics in O+O and Ne+Ne collisions at the LHC",
+   "authors": [
+    "Oscar Garcia-Montero",
+    "Jie Zhu"
+   ],
+   "categories": [
+    "nucl-th",
+    "hep-ph"
+   ],
+   "cross": false,
+   "abstract": "Light ion collisions at the LHC provide a unique opportunity to test the emergence of QGP-like collectivity in systems that are small in transverse size but highly sensitive to nuclear structure. Recent O+O and Ne+Ne measurements have established sizable anisotropic flow and a characteristic enhancement of elliptic flow in central Ne+Ne collisions, suggesting a hydrodynamic response to the intrinsic geometry of $^{20}$Ne. However, this interpretation is largely based on midrapidity observables and implicitly assumes that the observed collective response is representative of the light-ion fireball as a whole. Here we test this assumption by performing event-by-event simulations of $^{16}$O+$^{16}$O, and $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=5.36$ TeV with the 3D initial-state model McDipper coupled via free streaming to the viscous hydrodynamic model CLVisc, followed by hadronic afterburner SMASH. The McDipper framework combines a $k_\\perp$-factorized Color Glass Condensate hybrid approach with ab initio nuclear configurations, allowing us to follow how nuclear geometry is encoded in the longitudinal structure of the final state. By studying rapidity-dependent particle production, mean transverse momentum, anisotropic flow, and flow decorrelations, we extend the comparison between O+O and Ne+Ne collisions to the longitudinal direction. We find that the shape of $v_n(\\eta)$ is nearly identical in the two systems, so that the Ne+Ne/O+O differences observed at midrapidity persist over the whole pseudorapidity range, and we provide predictions for the rapidity-odd directed flow and the longitudinal flow decorrelation in light-ion collisions.",
+   "followed": [],
+   "hits": [
+    "nuclear structure",
+    "ab initio"
+   ],
+   "score": 6.0
+  }
+ ]
+}
