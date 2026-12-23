@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-23",
+ "scanned": 389,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.36916",
+   "link": "https://arxiv.org/abs/2612.36916",
+   "title": "A Black Hole Effective Field Theory for Holographic Fluids",
+   "authors": [
+    "Sergio Barbosa",
+    "Sylvain Fichet"
+   ],
+   "categories": [
+    "hep-th"
+   ],
+   "cross": false,
+   "abstract": "In holography, bulk black holes correspond to configurations of a fluid in the dual strongly-coupled theory. We show that the well-known effective field theory (EFT) of black holes becomes, when implemented in the holographic framework, a computational toolkit to explore the non-dissipative properties of the holographic fluid. Moreover, information on bulk black hole themselves, such as dynamical stability, can be inferred from the study of the fluid. We exhibit a variety of clear-cut results obtained through this EFT technique, both for planar and spherical horizon geometries.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.35612",
+   "link": "https://arxiv.org/abs/2612.35612",
+   "title": "Unitarity/thermodynamic bounds on Scherk-Schwarz potentials I",
+   "authors": [
+    "Alek Bedroya",
+    "Nicolas Patino",
+    "Paul J. Steinhardt"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "We identify conditions for which the scalar potential of a Scherk-Schwarz compactification with $d\\geq3$ noncompact dimensions is related to the thermal free-energy density of the $(d{+}1)$-dimensional parent theory by $V_{\\rm SS}=\\beta f$, where $\\beta$ is the circumference of the circle and the inverse temperature. We find the relation between the canonically normalized radion field $\\rho$ in the Scherk-Schwarz picture and temperature in the thermodynamic picture and argue that it is protected under loop-corrections. Using this relation for real potentials, we find two bounds on the scalar potential along $\\rho$ when Wilson-line axions are set to zero: (i) $-\\partial_\\rho V_{\\rm SS}<c_d V_{\\rm SS}$ and (ii) $\\partial_\\rho^2 V_{\\rm SS} +\\tfrac{d+2}{2}c_d\\,\\partial_\\rho V_{\\rm SS}+\\tfrac{d}{2}c_d^2 V_{\\rm SS}<0$ in $d$-dimensional reduced Planck units with $c_d=2/\\sqrt{(d-1)(d-2)}$. The inequalities can be derived either from unitarity or from thermodynamic positivity of entropy and specific heat. We use the inequalities to show that all critical points of the Scherk-Schwarz potential are perturbatively unstable and prove the refined de Sitter conjecture with explicit constants for Scherk-Schwarz compactifications. A corollary is that it is impossible to realize inflation in the Scherk-Schwarz landscape, and dark energy in this corner must be time-varying. Notably, the slope upper bound $c_4=\\sqrt{2/3}$ matches the range preferred by current observations. We also show that axions descending from higher-dimensional gauge fields cannot be tachyonic for trivial holonomy and are strictly massive if charge completeness holds. In a companion paper, we extend our work to twisted compactifications and complex potentials, and we show that our results are non-trivially satisfied in weakly-coupled string theory.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.35638",
+   "link": "https://arxiv.org/abs/2612.35638",
+   "title": "Unitarity/thermodynamic bounds on Scherk-Schwarz potentials II",
+   "authors": [
+    "Alek Bedroya",
+    "Nicolas Patino",
+    "Paul J. Steinhardt"
+   ],
+   "categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "In Part I, we showed that the scalar potential of a Scherk-Schwarz compactification with $d$ noncompact dimensions on a circle of circumference $\\beta$ equals $\\beta$ times the free-energy density of its $(d{+}1)$-dimensional parent theory at temperature $T=1/\\beta$. Wherever this potential is real, positivity of the entropy, specific heat, and charge susceptibility bounds its slope and curvature along the radion direction, forces its Wilson-line axions to be non-tachyonic at trivial holonomy, and rules out perturbatively stable vacua. Here we extend these results to the complex potentials that arise when tachyonic infrared divergences are regulated. A Scherk-Schwarz compactification can develop a tachyon in five ways, each signaling an instability with a thermodynamic interpretation: (i) a winding tachyon, an instability of the canonical ensemble driven by exponential growth of the density of states; (ii) a tachyon of the parent theory, an instability of the parent vacuum; (iii) a massless scalar of the parent that becomes tachyonic, a positive-temperature thermodynamic instability; (iv) a tachyonic radion, a gravitational instability under variations of the local temperature; and (v) tachyonic Wilson-line axions, an instability of charge fluctuations. When the only tachyons are the massless scalars of the parent and the radion, the potential becomes complex at higher loops, but its real part continues to satisfy all the bounds. We verify the inequalities for the one-loop potentials of the heterotic, type IIA, and type IIB strings and follow them through the Hagedorn transition, obtaining the imaginary parts of the potential, entropy, and specific heat in closed form and finding the predicted sequence of sign changes. Finally, we generalize our results to compactifications with nontrivial twists and explain why they do not extend to other spin structures or generic internal manifolds.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.37238",
+   "link": "https://arxiv.org/abs/2612.37238",
+   "title": "Ab Initio Description of Collective Excitations in the In-Medium (S)RPA and CI",
+   "authors": [
+    "Michelle M\\\"uller",
+    "Cedric Wenz",
+    "Robert Roth"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "We present two novel in-medium based ab initio approaches for the calculation of transition strengths in the giant-resonance region: the in-medium random-phase approximation (IM-RPA) with its extension to second order (IM-SRPA), and the in-medium configuration interaction (IM-CI) combined with the Lanczos strength-function method. By merging the IM-SRG with (S)RPA, we address the challenge of a proper treatment of correlations in the ground state. We show that in the in-medium based version, (S)RPA can be reduced to the simpler (second-order) Tamm-Dancoff approximation, yielding a considerable improvement in computational efficiency and resolving issues with SRPA instabilities. We present transition strengths for the nuclei $^{\\mathrm{16}}\\mathrm{O}$, $^{\\mathrm{40}}\\mathrm{Ca}$, and $^{\\mathrm{48}}\\mathrm{Ca}$, and benchmark our results against experimental data. In a next step, we show that these IM-SRG based equations-of-motion methods are formally and numerically equivalent to IM-CI calculations for the strength distributions. Since IM-CI can directly access higher-order particle-hole excitations, we explore the convergence of strength distributions with respect to the excitation rank, for the first time considering up to four-particle-four-hole contributions.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 6.0
+  }
+ ]
+}
