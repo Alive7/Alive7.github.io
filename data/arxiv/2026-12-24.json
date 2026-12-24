@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-24",
+ "scanned": 347,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.38819",
+   "link": "https://arxiv.org/abs/2612.38819",
+   "title": "Two-body radial correlations in light nuclei and mean transverse momentum fluctuations in fixed-target nucleus-nucleus collisions",
+   "authors": [
+    "Xiang Fan",
+    "Nicolas Borghini"
+   ],
+   "categories": [
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "We study the possibility to probe the radial (monopole) component of nuclear two-body correlations, associated with quantum fluctuations of the nucleus size, via measurements of transverse-momentum fluctuations in high-energy nucleus-nucleus collisions. Using different sets of ab initio configurations of $^{16}$O, we isolate long-range two-nucleon radial correlations from the size fluctuations: Nuclear lattice effective field theory (NLEFT) and variational Monte Carlo (VMC) predict radial correlations of opposite sign. This monopole component of intra-nuclear correlations results in event-by-event fluctuations of the transverse size of the initial state of lead-oxygen collisions. We simulate fixed-target Pb+O collisions at $\\sqrt{s_{\\rm NN}} = 70.9$ GeV with a hybrid McDIPPER + CLVisc + SMASH model that gives a fair description of the LHCb Pb+Ne and Pb+Ar flow data, and study the fluctuations of the event-averaged transverse momentum $p_T$ within the LHCb acceptance. We show that NLEFT and VMC configurations lead to sizable differences of order 20% in the mean-$p_T$ fluctuations. This demonstrates that mean-$p_T$ fluctuations are a promising probe of the monopole component of two-body nuclear correlations, complementary to low-energy spectroscopy.",
+   "followed": [],
+   "hits": [
+    "ab initio",
+    "effective field theory"
+   ],
+   "score": 7.0
+  },
+  {
+   "id": "2612.38193",
+   "link": "https://arxiv.org/abs/2612.38193",
+   "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+   "authors": [
+    "Jack Yang"
+   ],
+   "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.chem-ph"
+   ],
+   "cross": true,
+   "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.39120",
+   "link": "https://arxiv.org/abs/2612.39120",
+   "title": "General cubic curvature corrections to compact stars in gravitational EFTs",
+   "authors": [
+    "Kota Numajiri",
+    "Pengju Hu",
+    "Yi Pang",
+    "Shinji Mukohyama"
+   ],
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "cross": true,
+   "abstract": "We investigate general cubic curvature corrections to compact stars within the effective field theory of gravity. Treating the eight independent six-derivative operators perturbatively, we construct static, spherically symmetric stellar solutions and compute corrections to their gravitational masses. To ensure regularity, we introduce a prescription for regularizing and smoothing the stellar equation of state. We find that different curvature operators induce distinct mass corrections, depending on the central pressure and equation of state. By examining perturbative consistency, we obtain indicative constraints on the EFT parameters that can be tighter than existing black-hole-based bounds. Our results demonstrate that neutron stars provide a complementary and potentially more sensitive probe of gravitational effective field theories, particularly of curvature operators inaccessible to vacuum black-hole observations.",
+   "followed": [],
+   "hits": [
+    "effective field theory",
+    "neutron star",
+    "equation of state"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.39471",
+   "link": "https://arxiv.org/abs/2612.39471",
+   "title": "Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins",
+   "authors": [
+    "Andrea Mattioni",
+    "Jake Iles-Smith",
+    "Ahsan Nazir",
+    "Nicholas F. Chilton"
+   ],
+   "categories": [
+    "quant-ph",
+    "physics.chem-ph"
+   ],
+   "cross": false,
+   "abstract": "Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations. Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Pad\\'e expansion of the bath correlation functions. This approach reduces traditionally intractable multi-dimensional integrals to efficient tensor contractions, enabling the first ab initio TCL4 simulation of a realistic multi-level molecular spin coupled to thousands of vibrational modes. Our model recovers the competition between one- and two-phonon spin dynamics without ad hoc regularisations, and predicts ground-state dephasing rates that are substantially slower and exhibit a different temperature dependence than previous estimates based on extensions of Fermi's golden rule. Furthermore, we demonstrate that population-coherence mixing occurs exclusively on ultrafast timescales, rigorously justifying the use of population-only models for the metastable dynamics of single-molecule magnets.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 6.0
+  }
+ ]
+}
