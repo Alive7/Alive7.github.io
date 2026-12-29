@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-29",
+ "scanned": 519,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.41477",
+   "link": "https://arxiv.org/abs/2612.41477",
+   "title": "Renormalization of the one-loop power spectrum at finite momentum in the effective field theory of single-field inflation",
+   "authors": [
+    "Cheng-Jun Fang",
+    "Zong-Kuan Guo"
+   ],
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "cross": false,
+   "abstract": "In the decoupling limit of canonical single-field inflation, we extend the one-loop power spectrum of the Goldstone clock $\\pi$ beyond the leading adiabatic soft limit to finite external momentum on backgrounds with arbitrary smooth transients. We track all ultraviolet divergences order by order without choosing a regulator in advance. A nonlinear change of variables in the renormalized action for inflaton fluctuations on spatially flat slices does not automatically remove all divergences in the $\\pi$ description. Imposing $\\langle\\pi\\rangle=0$ and retaining only a potential counterterm leaves, in addition to the loop-momentum boundary term inherited from the soft limit, a bulk kinetic divergence and, when the background velocity is still changing at observation, a linearly divergent spatial contact term at equal times. Translating the same one-point condition to flat gauge shows that averaging clock readings and averaging inflaton values select different backgrounds. The resulting shift in the background velocity directly accounts for the additional kinetic counterterm. The contact divergence reflects the fact that equal-time correlators of nonlinear variables need not be well defined. These results suggest that $\\langle\\pi\\rangle=0$ is a poor choice of renormalization condition on its own. Since the equal-time two-point function of $\\pi$ is not always well defined either, the Goldstone clock may be less suitable for loop calculations than the canonical inflaton fluctuation.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.41611",
+   "link": "https://arxiv.org/abs/2612.41611",
+   "title": "Recent developments in shell-model methods for nuclear structure",
+   "authors": [
+    "Calvin W. Johnson",
+    "Duy-Duc Dao",
+    "Noritaka Shimizu",
+    "Fr\\'ed\\'eric Nowacki"
+   ],
+   "categories": [
+    "nucl-th",
+    "physics.comp-ph"
+   ],
+   "cross": false,
+   "abstract": "The interacting nuclear shell model, an example of the configuration-interaction method where one expands wave functions in a basis, is a flexible and intuitive approach to nuclear structure, and continues to be used even after more than seventy years. Much of the history of the shell-model can be understood through the story of constructing the basis. Simple basis states, such as Slater determinants with fixed total $J_z$ or $M$, are easy and efficient to work with, but require large dimensions to build up collectivity and other correlations. More complicated basis states may capture much of the physics, but also come with significant computational overhead. Both the 'M-scheme' basis states and the Hamiltonian matrix elements in the M-scheme can be computed very efficiently, so efficiently that one can reduce the storage of many-body matrix elements by orders of magnitude. Other basis schemes, such as using only states of good total angular momentum J or states within a group irrep, are attractive because of the much smaller dimensionality and the capture of important physics, but in those cases calculation of Hamiltonian matrix elements is significantly more expensive. The exponential growth of the dimensions of 'simple' bases, limiting current calculations even on modern supercomputers, has spurred interest in bases that both capture collectivity, in particular deformation and pairing correlations, but are nonetheless practical. We explore three recent developments: the Monte Carlo Shell Model built upon quasi-particle vacua; the discrete non-orthogonal basis shell model; and the weak proton-neutron entanglement approximation. Each of these capture important collective modes in the nucleus, and will help to keep the shell model a forefront tool into the near future.",
+   "followed": [],
+   "hits": [
+    "nuclear structure",
+    "shell model"
+   ],
+   "score": 8.0
+  },
+  {
+   "id": "2612.44990",
+   "link": "https://arxiv.org/abs/2612.44990",
+   "title": "A Cross-Section Continuous Second Law for Dynamical Black Holes in Effective Field Theory",
+   "authors": [
+    "Delong Kong",
+    "Yu Tian",
+    "Hongbao Zhang"
+   ],
+   "categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "cross": true,
+   "abstract": "We construct a quadratic order dynamical correction to the Hollands-Wald-Zhang (HWZ) entropy for vacuum perturbations in gravitational effective field theories (EFTs), which is defined order by order in derivatives. For any fixed number of derivatives, the entropy satisfies the second law of black hole mechanics between two arbitrary horizon cuts under second order perturbations in the sense of EFT. Moreover, it is continuous under the continuous deformations of horizon cross-sections.",
+   "followed": [],
+   "hits": [
+    "effective field theory"
+   ],
+   "score": 8.0
+  }
+ ]
+}
