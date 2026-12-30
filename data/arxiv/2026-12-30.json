@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-30",
+ "scanned": 309,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.46336",
+   "link": "https://arxiv.org/abs/2612.46336",
+   "title": "Correlation between anisotropic flow and mean transverse momentum as a probe of nuclear deformation in light-ion collisions",
+   "authors": [
+    "Suraj Prasad",
+    "Aswathy Menon Kavumpadikkal Radhakrishnan",
+    "Raghunath Sahoo",
+    "Gergely G\\'abor Barnaf\\\"oldi"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-ex",
+    "hep-th",
+    "nucl-ex",
+    "nucl-th"
+   ],
+   "cross": false,
+   "abstract": "The correlation between the anisotropic flow and the event-by-event mean transverse momentum is sensitive to the correlation between the shape and the size of the initial overlap region. In this work, we study this correlation for the elliptic flow in oxygen--oxygen (OO) and neon--neon (Ne--Ne) collisions at the Large Hadron Collider, where $^{16}$O has no sizeable quadrupole deformation but a tetrahedral $\\alpha$-cluster structure, and $^{20}$Ne has a large quadrupole deformation with an elongated, bowling-pin-like shape. Such a deformation is expected to reduce the correlation in central collisions. The collisions are simulated with a multiphase transport model (AMPT) and a hybrid hydrodynamic model (TRENTo + MUSIC + SMASH), using {\\it ab initio} nuclear configurations from the Projected Generator Coordinate Method. In central collisions, the correlation is strongly positive in AMPT and close to zero in the hybrid model. Nevertheless, both models give a lower correlation in central Ne--Ne collisions than in OO collisions. This reduction follows that of an initial-state estimator built from the eccentricity and the transverse size of the participant nucleons and is attributed to the quadrupole deformation of $^{20}$Ne. In AMPT, the configurations from Nuclear Lattice Effective Field Theory give a similar reduction, although the structure of $^{16}$O can also affect it.",
+   "followed": [],
+   "hits": [
+    "ab initio",
+    "effective field theory"
+   ],
+   "score": 7.0
+  }
+ ]
+}
