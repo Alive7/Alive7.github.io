@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-31",
+ "scanned": 352,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [],
+ "matched": [
+  {
+   "id": "2612.48632",
+   "link": "https://arxiv.org/abs/2612.48632",
+   "title": "Scattering-Amplitude Methods in Effective Field Theory",
+   "authors": [
+    "Ziyu Dong",
+    "Teng Ma",
+    "Jing Shu",
+    "Zizheng Zhou"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-th"
+   ],
+   "cross": false,
+   "abstract": "On-shell scattering amplitudes provide an efficient framework for constructing effective field theories (EFTs) and computing quantum corrections. Momentum conservation and the on-shell conditions eliminate many redundancies among local operators. In gauge theories, summing only over physical states in unitarity cuts avoids the cancellations associated with unphysical polarizations. We review the rapid progress in applying these methods to EFTs with both massless and massive particles. The classification of local amplitudes by particle content and symmetry has led to explicit bases of independent interactions. Matching and renormalization can now be carried out directly in these bases. The helicity and partial-wave structure of amplitudes reveals selection rules for operator mixing and for interference in collider observables. In classical gravity, scattering amplitudes relate the spin and internal structure of compact objects to their motion and radiation. Even without a specific ultraviolet theory, dispersion relations and the S-matrix bootstrap constrain EFT coefficients under suitable assumptions about high-energy scattering.",
+   "followed": [],
+   "hits": [
+    "effective field theory",
+    "Unitarity"
+   ],
+   "score": 11.0
+  },
+  {
+   "id": "2612.48465",
+   "link": "https://arxiv.org/abs/2612.48465",
+   "title": "Hydrodynamic attractor of constant Knudsen number in ultracold atoms near unitarity",
+   "authors": [
+    "Li Yan"
+   ],
+   "categories": [
+    "cond-mat.quant-gas"
+   ],
+   "cross": false,
+   "abstract": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory. Within a relaxation-time description, a bidirectional exponential ramp of the scattering length keeps the Knudsen number fixed during time evolution, yielding an exact fixed-point solution for the normalized bulk pressure. A family of stable fixed points defines the constant-Kn attractor, whose inverse is linear in Kn. Measurable through Tan's contact, the attractor predicts two complementary linear relations: between the inverse asymptotic plateau and Kn, and between the inverse effective relaxation time of the transient evolution and Kn. The simultaneous observation of both linearities would provide direct and stringent evidence for hydrodynamic attractor behavior in near-unitary cold atoms.",
+   "followed": [],
+   "hits": [
+    "Fermi gas",
+    "Unitarity"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": "2612.47943",
+   "link": "https://arxiv.org/abs/2612.47943",
+   "title": "Weakly Magical Unitarity Triangles",
+   "authors": [
+    "Cem Murat Ayber",
+    "Marcela Carena",
+    "Seyda Ipek",
+    "Corbin Pacheco",
+    "Nausheen R. Shah",
+    "Carlos E. M. Wagner"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-th",
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "The origin of the observed pattern of fermion mixing is unknown. We ask whether this pattern is reflected in nonstabilizerness, or quantum magic. To probe this connection, we construct rephasing-invariant states from the flavor coefficients of charged-current amplitudes in flavor-changing transitions $i\\leftrightarrow f$. We show that the magic of each state, measured by its stabilizer R\\'enyi-2 entropy, depends only on the normalized area of the corresponding unitarity triangle and decreases as that area grows. Since the average magic vanishes at trimaximal mixing, where all six triangles are equilateral, we impose the observed mixing hierarchies and determine the value of the $CP$-violating phase at the magic minimum in each sector. For the CKM matrix, the minimum gives nearly right-angled $ut$ and $db$ triangles with a common angle $\\alpha\\simeq87^\\circ$, and $\\delta_{\\rm CP}\\simeq\\gamma \\simeq70^\\circ$, less than $5^\\circ$ above both the direct determination of $\\gamma$ and the global fit for $\\delta_{\\rm CP}$. For either mass ordering in the PMNS matrix, the magic minimum lies close to maximal $CP$-violation, $ | \\sin \\delta_{\\rm CP}| = 1 $. This agrees with the best fit for inverted ordering ($\\delta_{\\rm CP} \\simeq 274^\\circ$). For normal ordering, which recent global analyses favor, the best fit lies closer to the $CP$-conserving point, although $| \\sin \\delta_{\\rm CP}| \\simeq 1 $ is not excluded. The DUNE and Hyper-Kamiokande experiments will test the magic prediction for near-maximal leptonic $CP$ violation in the future.",
+   "followed": [],
+   "hits": [
+    "Unitarity"
+   ],
+   "score": 6.0
+  }
+ ]
+}
