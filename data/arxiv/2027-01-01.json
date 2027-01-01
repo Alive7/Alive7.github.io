@@ -1,0 +1,153 @@
+{
+ "date": "2027-01-01",
+ "scanned": 350,
+ "categories": [
+  "nucl-th",
+  "quant-ph",
+  "nucl-ex",
+  "astro-ph.HE",
+  "astro-ph.CO",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech",
+  "hep-lat",
+  "hep-ph",
+  "hep-th",
+  "physics.atom-ph",
+  "physics.chem-ph"
+ ],
+ "followed": [
+  {
+   "id": "2612.49435",
+   "link": "https://arxiv.org/abs/2612.49435",
+   "title": "Reference-Specific Quantum Flow States in a Dual-Space Variational Framework",
+   "authors": [
+    "Bhumika Jayee",
+    "Vibin Abraham",
+    "Bo Peng",
+    "Nicholas P. Bauman"
+   ],
+   "categories": [
+    "quant-ph"
+   ],
+   "cross": false,
+   "abstract": "The accurate description of strongly correlated many-body systems remains a major challenge for classical and quantum computing. We introduce the dual-space quantum flow (DS-QFlow) formalism, which combines the dimensionality reduction capabilities of quantum flow (QFlow) with the variational flexibility of dual-space nonorthogonal configuration interaction (DS-NOCI). DS-QFlow describes strongly correlated states through independent, reference-specific single-reference QFlow simulations that probe different regions of the target Hilbert space. The resulting correlated states are combined with a classically accessible reference manifold through a generalized eigenvalue problem, enabling the variational integration of complementary correlation effects. A key feature of DS-QFlow is the separation of quantum resource requirements for cluster amplitude optimization in reduced-dimensionality active spaces from those for evaluating Hamiltonian and overlap matrix elements in the target space. We assess DS-QFlow through classical simulations of a linear H$_6$ chain, the N$_2$ molecule, and a half-filled six-site Fermi-Hubbard model across weakly and strongly correlated regimes. For N$_2$, DS-QFlow achieves sub-millihartree accuracy relative to full configuration interaction across all considered bond lengths using eight reference determinants and only five correlated QFlow states. For the Fermi-Hubbard model, DS-QFlow maintains near-unity ground-state fidelities, defined as overlaps with the exact wave function, even in the strongly correlated regime, reaching 0.998 at $U/t=10$. These results demonstrate the potential of DS-QFlow to describe strongly correlated many-body states using relatively simple single-reference simulations and establish a foundation for the selective generation of correlated states in future hybrid quantum-classical implementations.",
+   "followed": [
+    "Nicholas P. Bauman"
+   ],
+   "hits": [
+    "Quantum flow"
+   ],
+   "score": 4.0
+  }
+ ],
+ "matched": [
+  {
+   "id": "2612.48465",
+   "link": "https://arxiv.org/abs/2612.48465",
+   "title": "Hydrodynamic attractor of constant Knudsen number in ultracold atoms near unitarity",
+   "authors": [
+    "Li Yan"
+   ],
+   "categories": [
+    "cond-mat.quant-gas",
+    "nucl-th"
+   ],
+   "cross": true,
+   "abstract": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory. Within a relaxation-time description, a bidirectional exponential ramp of the scattering length keeps the Knudsen number fixed during time evolution, yielding an exact fixed-point solution for the normalized bulk pressure. A family of stable fixed points defines the constant-Kn attractor, whose inverse is linear in Kn. Measurable through Tan's contact, the attractor predicts two complementary linear relations: between the inverse asymptotic plateau and Kn, and between the inverse effective relaxation time of the transient evolution and Kn. The simultaneous observation of both linearities would provide direct and stringent evidence for hydrodynamic attractor behavior in near-unitary cold atoms.",
+   "followed": [],
+   "hits": [
+    "Fermi gas",
+    "Unitarity"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": "2612.49857",
+   "link": "https://arxiv.org/abs/2612.49857",
+   "title": "Transport properties in one-dimensional p-wave Fermi gases",
+   "authors": [
+    "Xiangguo Yin",
+    "Yingdan Su"
+   ],
+   "categories": [
+    "cond-mat.quant-gas"
+   ],
+   "cross": false,
+   "abstract": "Transport in nonergodic integrable quantum many-body systems features characteristic ballistic behavior. Here we study ballistic transport in the one-dimensional attractive p-wave Fermi gas using thermodynamic Bethe ansatz and generalized hydrodynamics. We derive the Drude weight and establish its universal relation to thermodynamic quantities for Galilean-invariant integrable systems. With Sommerfeld expansion, we obtain low-temperature results and examine the interaction and temperature dependence of the Drude weight. We also simulate non-equilibrium dynamics under tilted potential, local chemical potential and temperature gradients; steady-state transport coefficients match our analytical formulas. Near the quantum critical point from vacuum to finite-density Fermi state, the transport coefficients show universal scaling consistent with dynamical exponent \\(z=2\\) and correlation length exponent \\(\\nu=1/2\\). This work clarifies the ballistic transport of p-wave Fermi gases and advances the understanding of continuum integrable systems.",
+   "followed": [],
+   "hits": [
+    "Fermi gas"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.50323",
+   "link": "https://arxiv.org/abs/2612.50323",
+   "title": "Probing nuclear structure with directed flow in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ GeV",
+   "authors": [
+    "Jing Gu",
+    "Jinhui Chen",
+    "Jie Zhao"
+   ],
+   "categories": [
+    "nucl-th",
+    "nucl-ex"
+   ],
+   "cross": false,
+   "abstract": "Elliptic and higher-order flow in high-energy light-ion collisions probe the initial nuclear geometry. At collision energies of a few GeV, baryon stopping and the longer spectator passage time may make directed flow ($v_1$) sensitive to the spatial distribution of nucleons. We investigate the sensitivity of directed flow to the nuclear structure of $^{20}$Ne and its dependence on collision energy. We use the ultrarelativistic quantum molecular dynamics (UrQMD) model to calculate charged-particle $v_1$ as a function of pseudorapidity and transverse momentum in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ and 200 GeV. A spherical Woods-Saxon density serves as the reference for comparison with a deformed Woods-Saxon density and a five-$\\alpha$ clustered configuration. Supplementary calculations are performed at 3 GeV using JAM with a momentum-dependent mean field. At 3~GeV, both the deformed and clustered configurations yield smaller $v_1$ at low transverse momentum and a smaller magnitude of $v_1$ at intermediate pseudorapidity than the spherical reference. The JAM calculations reproduce this qualitative trend. In UrQMD, the directed flow signal at low transverse momentum is of order $10^{-2}$ at 3~GeV and $10^{-4}$-$10^{-3}$ at 200~GeV. With the available statistics, the differences among the three configurations are more clearly resolved at 3 GeV. The larger directed flow signal at low energies facilitates the experimental resolution of comparable relative changes in $v_1$ due to nuclear structure. Our results suggest that low-energy directed flow can provide a complementary probe of light-nuclear structure alongside measurements of elliptic and higher-order flow at high energies.",
+   "followed": [],
+   "hits": [
+    "nuclear structure"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.50425",
+   "link": "https://arxiv.org/abs/2612.50425",
+   "title": "Are Four-Nucleon Forces Negligible in Ab Initio Nuclear Calculations?",
+   "authors": [
+    "Xin Zhen",
+    "Rongzhe Hu",
+    "Junchen Pei",
+    "Furong Xu"
+   ],
+   "categories": [
+    "nucl-th",
+    "nucl-ex"
+   ],
+   "cross": false,
+   "abstract": "We report the first study of in-medium many-body correlations induced by chiral four-nucleon forces (4NFs) at N$^3$LO. The attractive contributions of 4NFs at the Hartree-Fock level compete with repulsive many-body correlations, which are strongly enhanced by the three-nucleon background in symmetric nuclear matter, resulting in a small net attraction in pure neutron matter but a non-negligible net repulsion in symmetric nuclear matter. The total 4NF contributions become increasingly significant at higher densities, increasing the pressure of symmetric nuclear matter by up to $38\\%$ near twice saturation density and softening the symmetry energy at suprasaturation densities. Our findings demonstrate the need to consider 4NFs in quantitative comparisons between microscopic predictions for dense nuclear matter and constraints from heavy-ion collisions.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": "2612.50715",
+   "link": "https://arxiv.org/abs/2612.50715",
+   "title": "No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces",
+   "authors": [
+    "Davide Tisi",
+    "Renata Sechi",
+    "Adem R. N. Aouichaoui",
+    "Klaus B. M{\\o}ller",
+    "Heine A. Hansen",
+    "Arghya Bhowmik",
+    "Ivano E. Castelli"
+   ],
+   "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.chem-ph",
+    "physics.comp-ph"
+   ],
+   "cross": true,
+   "abstract": "Ab initio molecular dynamics (AIMD) simulations at constant electrode potential describe electrified solid-liquid interfaces from first principles; however, their computational demand limits trajectory lengths to tens of picoseconds. In this work, we accelerate AIMD simulations of charged interfaces with reversible multiple time stepping. The electrode charge in the AIMD simulations fluctuates around an average value following the fluctuation-dissipation theorem (FDT), and it is screened by the solvated jellium (SJ) method (FDT-SJM). A universal machine-learned interatomic potential (PET-MAD), used without any fine-tuning and unaware of the electrode charge and potential, provides the fast force evaluation at a 0.5 fs inner step. The FDT-SJM first-principles calculation is performed only every outer step $\\Delta$, it performs the slow force correction and the electrode potential, and the excess charge is propagated with the FDT equation. The Au(111)/water interface was studied at -0.84 and 0.76 V versus the standard hydrogen electrode (SHE) with AIMD; the MTS simulations with PET-MAD with the same setup, spacing the same range of potentials, with outer steps of 3 fs speed up the calculations up to 5x over AIMD. The PET-MAD mean charge and the water density, orientation and O--O pair correlation agree within the spread of independent runs, and the double-layer capacitance agrees with published AIMD literature for Au(111). We also derive an energy-balance diagnostic appropriate for constant-charge SJM forces with stochastic charge updates and use it, together with fixed-charge microcanonical tests, to define an acceptance criterion for $\\Delta$.",
+   "followed": [],
+   "hits": [
+    "ab initio"
+   ],
+   "score": 6.0
+  }
+ ]
+}
